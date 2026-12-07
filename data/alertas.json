@@ -1,5 +1,69 @@
 [
  {
+  "d": "2026-12-07",
+  "dominio": "incantatoeducacao.com.br",
+  "id": "incantato-incantatoeducacao",
+  "anunciante": "Incantato",
+  "tipo": "fogo",
+  "texto": "Entrou no 🔥: 6 anúncios, 1 anunciante, anúncio mais antigo com 10 dias."
+ },
+ {
+  "d": "2026-12-07",
+  "dominio": "asoniabarros.com.br",
+  "id": "sonia-barros-atelie-asoniabarros",
+  "anunciante": "Sonia Barros Ateliê",
+  "tipo": "fogo",
+  "texto": "Entrou no 🔥: 43 anúncios, 1 anunciante, anúncio mais antigo com 19 dias."
+ },
+ {
+  "d": "2026-12-07",
+  "dominio": "institutopsicologiatomista.com.br",
+  "id": "rafael-de-abreu-psi-institutopsicologiatomista",
+  "anunciante": "Rafael de Abreu Psi",
+  "tipo": "fogo",
+  "texto": "Entrou no 🔥: 22 anúncios, 1 anunciante, anúncio mais antigo com 19 dias."
+ },
+ {
+  "d": "2026-12-07",
+  "dominio": "aisnemorelli.com.br",
+  "id": "aisne-morelli-aisnemorelli",
+  "anunciante": "Aisne morelli",
+  "tipo": "anunciantes",
+  "texto": "Mais gente rodando o domínio: 0 → 1 anunciantes."
+ },
+ {
+  "d": "2026-12-07",
+  "dominio": "pb.larigps.com.br",
+  "id": "larissa-lirio-pb",
+  "anunciante": "Larissa Lirio",
+  "tipo": "fogo",
+  "texto": "Entrou no 🔥: 3 anúncios, 1 anunciante, anúncio mais antigo com 10 dias."
+ },
+ {
+  "d": "2026-12-07",
+  "dominio": "pordentrodomotor.com.br",
+  "id": "por-dentro-do-motor-pordentrodomotor",
+  "anunciante": "Por Dentro do Motor",
+  "tipo": "fogo",
+  "texto": "Entrou no 🔥: 5 anúncios, 1 anunciante, anúncio mais antigo com 21 dias."
+ },
+ {
+  "d": "2026-12-07",
+  "dominio": "alinecustodio.com.br",
+  "id": "aline-custodio-penteados-alinecustodio",
+  "anunciante": "Aline Custodio Penteados",
+  "tipo": "caiu",
+  "texto": "Anúncios ativos caíram de 52 para 2 em um dia."
+ },
+ {
+  "d": "2026-12-07",
+  "dominio": "alinecustodio.com.br",
+  "id": "aline-custodio-penteados-alinecustodio",
+  "anunciante": "Aline Custodio Penteados",
+  "tipo": "pagina",
+  "texto": "Página de vendas mudou o preço: R$997 → R$1.197."
+ },
+ {
   "d": "2026-11-30",
   "dominio": "alinecustodio.com.br",
   "id": "aline-custodio-penteados-alinecustodio",
