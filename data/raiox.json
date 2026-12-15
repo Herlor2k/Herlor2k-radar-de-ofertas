@@ -9,28 +9,22 @@
     "tipo": "preço",
     "de": "R$997",
     "para": "R$1.197"
-   },
-   {
-    "d": "2026-12-14",
-    "tipo": "preço",
-    "de": "R$1.197",
-    "para": "R$47"
    }
   ],
   "pagina": {
    "precos": [
-    "R$47"
+    "R$1.197"
    ],
-   "ancora": null,
-   "bonus": null,
-   "garantia_dias": null,
+   "ancora": "R$3.770,49",
+   "bonus": 4,
+   "garantia_dias": 7,
    "checkout": null,
-   "video": false,
+   "video": true,
    "order_bump": null,
-   "formato": "imersão online em aulas gravadas",
-   "promessa": "Imersão curta para cabeleireiras dominarem preparo, coques e penteados de noiva que duram o evento todo",
+   "formato": "cursos em vídeo + kit físico + workshop presencial",
+   "promessa": "Pacote de Black com acesso vitalício a todos os cursos de penteado atuais e futuros por um pagamento único; a imersão de R$47 aparece só como item do pacote.",
    "h1_hash": "88a3f6d0da24",
-   "lida_em": "2026-12-14"
+   "lida_em": "2026-12-07"
   }
  },
  "ebook.acessibilidadearquitetonica.com": {
