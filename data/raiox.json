@@ -2,29 +2,41 @@
  "alinecustodio.com.br": {
   "ganchos": {},
   "criativos": [],
-  "criativos_em": "2026-12-14",
+  "criativos_em": "2026-12-21",
   "mudancas": [
    {
     "d": "2026-12-07",
     "tipo": "preço",
     "de": "R$997",
     "para": "R$1.197"
+   },
+   {
+    "d": "2026-12-21",
+    "tipo": "preço",
+    "de": "R$1.197",
+    "para": "R$47"
+   },
+   {
+    "d": "2026-12-21",
+    "tipo": "headline",
+    "de": null,
+    "para": null
    }
   ],
   "pagina": {
    "precos": [
-    "R$1.197"
+    "R$47"
    ],
-   "ancora": "R$3.770,49",
-   "bonus": 4,
+   "ancora": null,
+   "bonus": null,
    "garantia_dias": 7,
    "checkout": null,
-   "video": true,
+   "video": false,
    "order_bump": null,
-   "formato": "cursos em vídeo + kit físico + workshop presencial",
-   "promessa": "Pacote de Black com acesso vitalício a todos os cursos de penteado atuais e futuros por um pagamento único; a imersão de R$47 aparece só como item do pacote.",
-   "h1_hash": "88a3f6d0da24",
-   "lida_em": "2026-12-07"
+   "formato": "curso online com 3 aulas ao vivo e gravação",
+   "promessa": "Imersão curta online para aprender penteados profissionais, com acesso às gravações por um tempo",
+   "h1_hash": "b8258d2ea6cd",
+   "lida_em": "2026-12-21"
   }
  },
  "ebook.acessibilidadearquitetonica.com": {
@@ -50,7 +62,7 @@
     "gancho": "Mesma fórmula para um segundo livro, sobre calçadas acessíveis, também de R$67 por R$19,90."
    }
   ],
-  "criativos_em": "2026-12-14",
+  "criativos_em": "2026-12-21",
   "mudancas": [
    {
     "d": "2026-11-12",
@@ -69,90 +81,16 @@
    "checkout": null,
    "video": false,
    "order_bump": null,
-   "formato": "ebook PDF com pranchas visuais",
-   "promessa": "Aplicar a norma de acessibilidade nos projetos com pranchas visuais e cotas prontas para não ter reprovação",
+   "formato": "manual visual (ebook)",
+   "promessa": "Manual visual que traduz a norma de acessibilidade em cotas e comparações para o projeto não ser reprovado",
    "h1_hash": "247394d872d1",
-   "lida_em": "2026-12-14"
+   "lida_em": "2026-12-21"
   }
  },
  "nucleoedifica.com.br": {
-  "ganchos": {
-   "2257811125171471": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday",
-   "1719539889759756": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday",
-   "1889784792212646": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday",
-   "1887697278795199": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday",
-   "1709133890942631": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday",
-   "2425049918319154": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday",
-   "1709517767207193": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday",
-   "1206169981980764": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday"
-  },
-  "criativos": [
-   {
-    "id": "2257811125171471",
-    "inicio": "2026-12-09",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday"
-   },
-   {
-    "id": "1719539889759756",
-    "inicio": "2026-12-09",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday"
-   },
-   {
-    "id": "1889784792212646",
-    "inicio": "2026-12-09",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday"
-   },
-   {
-    "id": "1887697278795199",
-    "inicio": "2026-12-09",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday"
-   },
-   {
-    "id": "1709133890942631",
-    "inicio": "2026-12-14",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday"
-   },
-   {
-    "id": "2425049918319154",
-    "inicio": "2026-12-14",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday"
-   },
-   {
-    "id": "1709517767207193",
-    "inicio": "2026-12-14",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday"
-   },
-   {
-    "id": "1206169981980764",
-    "inicio": "2026-12-14",
-    "copias": 2,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Outro produto do mesmo anunciante: reabre vagas do curso de escada cascata usando o aniversário do autor como motivo e mantendo condição de Black Friday"
-   }
-  ],
-  "criativos_em": "2026-12-14",
+  "ganchos": {},
+  "criativos": [],
+  "criativos_em": "2026-12-21",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -165,36 +103,23 @@
    "video": false,
    "order_bump": null,
    "formato": "curso em vídeo (5 aulas)",
-   "promessa": "Ensinar quem trabalha em obra a ler plantas e projetos em poucos dias, mesmo sem formação técnica",
+   "promessa": "Aprender a ler e interpretar plantas e projetos arquitetônicos",
    "h1_hash": "049d21781e1c",
-   "lida_em": "2026-12-14"
+   "lida_em": "2026-12-21"
   }
  },
  "mineirodasvendas.com.br": {
   "ganchos": {
-   "2233466427457682": "Curso completo de tráfego a R$97 apoiado na autoridade de milhares de empresas atendidas e milhões investidos do próprio bolso.",
-   "1028903040040205": "Método em quatro etapas (estrutura, teste, otimização, escala) com autoridade de investimento próprio e preço reduzido para R$97.",
    "2752695461800089": "Separa simples de fácil para quebrar a expectativa de resultado rápido em negócios digitais.",
    "2355344571878888": "Outro produto do mesmo anunciante: serviço de gestão de tráfego para empresários, com consultoria inclusa.",
-   "1634156771742089": "Método em quatro etapas (estrutura, teste, otimização, escala) com autoridade de investimento próprio e preço reduzido para R$97."
+   "1474876761500808": "Estudar no próprio ritmo, com acesso vitalício ao curso de tráfego por R$97.",
+   "1916527472849886": "Tour pela área de alunos mostrando as aulas de Meta Ads, Google Ads e IA.",
+   "4537680936448507": "Planejar o teste antes de subir o anúncio; o curso ensina estruturar, testar e otimizar.",
+   "1480819803495561": "Convite para montar a primeira campanha, da configuração à leitura dos números.",
+   "2241903093349199": "Pergunta qual hipótese testar na próxima campanha e promete ensinar a decidir pelos dados.",
+   "1156651010447230": "Variação: definir o teste antes de anunciar, com acesso vitalício por R$97."
   },
   "criativos": [
-   {
-    "id": "2233466427457682",
-    "inicio": "2026-04-16",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Curso completo de tráfego a R$97 apoiado na autoridade de milhares de empresas atendidas e milhões investidos do próprio bolso."
-   },
-   {
-    "id": "1028903040040205",
-    "inicio": "2026-08-11",
-    "copias": 1,
-    "formato": "imagem",
-    "grupo": "antigo",
-    "gancho": "Método em quatro etapas (estrutura, teste, otimização, escala) com autoridade de investimento próprio e preço reduzido para R$97."
-   },
    {
     "id": "2752695461800089",
     "inicio": "2026-11-15",
@@ -206,36 +131,76 @@
    {
     "id": "2355344571878888",
     "inicio": "2026-11-26",
-    "copias": 3,
+    "copias": 6,
     "formato": "vídeo",
     "grupo": "antigo",
     "gancho": "Outro produto do mesmo anunciante: serviço de gestão de tráfego para empresários, com consultoria inclusa."
    },
    {
-    "id": "1634156771742089",
+    "id": "1474876761500808",
     "inicio": "2026-12-07",
     "copias": 1,
     "formato": "imagem",
+    "grupo": "antigo",
+    "gancho": "Estudar no próprio ritmo, com acesso vitalício ao curso de tráfego por R$97."
+   },
+   {
+    "id": "1916527472849886",
+    "inicio": "2026-12-08",
+    "copias": 3,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Tour pela área de alunos mostrando as aulas de Meta Ads, Google Ads e IA."
+   },
+   {
+    "id": "4537680936448507",
+    "inicio": "2026-12-11",
+    "copias": 1,
+    "formato": "imagem",
     "grupo": "novo",
-    "gancho": "Método em quatro etapas (estrutura, teste, otimização, escala) com autoridade de investimento próprio e preço reduzido para R$97."
+    "gancho": "Planejar o teste antes de subir o anúncio; o curso ensina estruturar, testar e otimizar."
+   },
+   {
+    "id": "1480819803495561",
+    "inicio": "2026-12-11",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "novo",
+    "gancho": "Convite para montar a primeira campanha, da configuração à leitura dos números."
+   },
+   {
+    "id": "2241903093349199",
+    "inicio": "2026-12-08",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "novo",
+    "gancho": "Pergunta qual hipótese testar na próxima campanha e promete ensinar a decidir pelos dados."
+   },
+   {
+    "id": "1156651010447230",
+    "inicio": "2026-12-08",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "novo",
+    "gancho": "Variação: definir o teste antes de anunciar, com acesso vitalício por R$97."
    }
   ],
-  "criativos_em": "2026-12-07",
+  "criativos_em": "2026-12-21",
   "mudancas": [],
   "pagina": {
    "precos": [
     "R$97"
    ],
-   "ancora": "R$2.329",
+   "ancora": "R$297",
    "bonus": 6,
    "garantia_dias": 7,
    "checkout": null,
-   "video": true,
+   "video": null,
    "order_bump": null,
-   "formato": "curso em vídeo",
-   "promessa": "Método de tráfego pago apoiado em IA, que o autor diz ter gerado lucro de oito dígitos, para iniciantes e experientes.",
+   "formato": "curso online",
+   "promessa": "Curso de tráfego pago em Meta e Google com IA e acesso vitalício",
    "h1_hash": "bbe9e30a2296",
-   "lida_em": "2026-12-07"
+   "lida_em": "2026-12-21"
   }
  },
  "codigodasduasrodas.pages.dev": {
@@ -357,46 +322,82 @@
  },
  "gmstarter.orbitpages.online": {
   "ganchos": {
-   "1680856273826236": "Barbeiros estão faturando com prótese capilar: entrada barata, por R$47, com fornecedores e materiais para começar.",
-   "2029058084473533": "Demanda crescente e falta de profissional qualificado: curso do zero para entrar na área.",
-   "2127243447891130": "Barbeiros estão faturando com prótese capilar: entrada barata, por R$47, com fornecedores e materiais para começar.",
-   "27263309806700888": "Barbeiros estão faturando com prótese capilar: entrada barata, por R$47, com fornecedores e materiais para começar."
+   "1208130028554153": "Barbeiros lucrando com prótese capilar; entrada por R$47 com fornecedores, material de apoio e fotos de antes e depois.",
+   "2373379333502114": "Demanda crescendo e falta de profissional: aprender do zero um procedimento bem pago como nova renda.",
+   "1072309929208083": "Barbeiros lucrando com prótese capilar; entrada por R$47 com fornecedores, material de apoio e fotos de antes e depois.",
+   "1705064421229855": "Barbeiros lucrando com prótese capilar; entrada por R$47 com fornecedores, material de apoio e fotos de antes e depois.",
+   "1601554208402787": "Outro produto do mesmo anunciante: aula avulsa de corte militar para quem já trabalha com prótese.",
+   "2568033410344965": "Outro produto do mesmo anunciante: aula avulsa de corte militar para quem já trabalha com prótese.",
+   "1493670256232128": "Outro produto do mesmo anunciante: aula avulsa de corte militar para quem já trabalha com prótese.",
+   "1215810027470564": "Outro produto do mesmo anunciante: aula avulsa de corte militar para quem já trabalha com prótese."
   },
   "criativos": [
    {
-    "id": "1680856273826236",
-    "inicio": "2026-10-19",
-    "copias": 3,
+    "id": "1208130028554153",
+    "inicio": "2026-12-04",
+    "copias": 1,
     "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Barbeiros estão faturando com prótese capilar: entrada barata, por R$47, com fornecedores e materiais para começar."
+    "gancho": "Barbeiros lucrando com prótese capilar; entrada por R$47 com fornecedores, material de apoio e fotos de antes e depois."
    },
    {
-    "id": "2029058084473533",
-    "inicio": "2026-10-19",
-    "copias": 3,
+    "id": "2373379333502114",
+    "inicio": "2026-12-04",
+    "copias": 1,
     "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Demanda crescente e falta de profissional qualificado: curso do zero para entrar na área."
+    "gancho": "Demanda crescendo e falta de profissional: aprender do zero um procedimento bem pago como nova renda."
    },
    {
-    "id": "2127243447891130",
-    "inicio": "2026-10-19",
-    "copias": 3,
+    "id": "1072309929208083",
+    "inicio": "2026-12-04",
+    "copias": 1,
     "formato": "imagem",
     "grupo": "antigo",
-    "gancho": "Barbeiros estão faturando com prótese capilar: entrada barata, por R$47, com fornecedores e materiais para começar."
+    "gancho": "Barbeiros lucrando com prótese capilar; entrada por R$47 com fornecedores, material de apoio e fotos de antes e depois."
    },
    {
-    "id": "27263309806700888",
-    "inicio": "2026-10-21",
-    "copias": 3,
+    "id": "1705064421229855",
+    "inicio": "2026-12-04",
+    "copias": 1,
     "formato": "imagem",
     "grupo": "antigo",
-    "gancho": "Barbeiros estão faturando com prótese capilar: entrada barata, por R$47, com fornecedores e materiais para começar."
+    "gancho": "Barbeiros lucrando com prótese capilar; entrada por R$47 com fornecedores, material de apoio e fotos de antes e depois."
+   },
+   {
+    "id": "1601554208402787",
+    "inicio": "2026-12-10",
+    "copias": 2,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Outro produto do mesmo anunciante: aula avulsa de corte militar para quem já trabalha com prótese."
+   },
+   {
+    "id": "2568033410344965",
+    "inicio": "2026-12-10",
+    "copias": 2,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Outro produto do mesmo anunciante: aula avulsa de corte militar para quem já trabalha com prótese."
+   },
+   {
+    "id": "1493670256232128",
+    "inicio": "2026-12-10",
+    "copias": 2,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Outro produto do mesmo anunciante: aula avulsa de corte militar para quem já trabalha com prótese."
+   },
+   {
+    "id": "1215810027470564",
+    "inicio": "2026-12-10",
+    "copias": 2,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Outro produto do mesmo anunciante: aula avulsa de corte militar para quem já trabalha com prótese."
    }
   ],
-  "criativos_em": "2026-11-19",
+  "criativos_em": "2026-12-21",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -406,12 +407,12 @@
    "bonus": null,
    "garantia_dias": 7,
    "checkout": "Eduzz",
-   "video": true,
+   "video": false,
    "order_bump": null,
-   "formato": "curso em vídeo",
-   "promessa": "Barbeiro sem experiência aprende a aplicar a primeira prótese capilar com aparência natural e atender o primeiro cliente em poucos dias.",
+   "formato": "curso online",
+   "promessa": "Barbeiro sem experiência aplica a primeira prótese capilar com aparência natural e consegue o primeiro cliente em poucos dias",
    "h1_hash": "ec9f40b12f78",
-   "lida_em": "2026-11-19"
+   "lida_em": "2026-12-21"
   }
  },
  "aplicativodocelucro.lovable.app": {
@@ -484,15 +485,15 @@
     "R$47"
    ],
    "ancora": "R$260",
-   "bonus": null,
+   "bonus": 4,
    "garantia_dias": null,
    "checkout": "Hotmart",
    "video": false,
    "order_bump": null,
-   "formato": "minicurso + receitas",
-   "promessa": "Criar os primeiros perfumes com receitas testadas em pouco tempo, sem desperdiçar material",
+   "formato": "minicurso em vídeo + apostila",
+   "promessa": "Aprender a criar perfumes de forma segura em cerca de uma hora",
    "h1_hash": "4d575f9fe3ff",
-   "lida_em": "2026-12-14"
+   "lida_em": "2026-12-21"
   },
   "ganchos": {
    "1543516614078327": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar.",
@@ -500,9 +501,9 @@
    "1699194974551219": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar.",
    "2213894979411274": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar.",
    "1784708642679284": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar.",
-   "1632731965163842": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar.",
    "28283123111339424": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material",
-   "1445335400810813": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material"
+   "1445335400810813": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material",
+   "835605066277535": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material."
   },
   "criativos": [
    {
@@ -546,14 +547,6 @@
     "gancho": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar."
    },
    {
-    "id": "1632731965163842",
-    "inicio": "2026-09-22",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar."
-   },
-   {
     "id": "28283123111339424",
     "inicio": "2026-09-22",
     "copias": 1,
@@ -568,9 +561,17 @@
     "formato": "vídeo",
     "grupo": "novo",
     "gancho": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material"
+   },
+   {
+    "id": "835605066277535",
+    "inicio": "2026-09-22",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material."
    }
   ],
-  "criativos_em": "2026-12-14"
+  "criativos_em": "2026-12-21"
  },
  "mayaracamposconfeitaria.com.br": {
   "ganchos": {
@@ -649,22 +650,22 @@
     "gancho": "Apelo afetivo: surpreender a família na ceia de Natal com sobremesas bonitas feitas em casa"
    }
   ],
-  "criativos_em": "2026-12-14",
+  "criativos_em": "2026-12-21",
   "mudancas": [],
   "pagina": {
    "precos": [
     "R$197"
    ],
    "ancora": "R$497",
-   "bonus": null,
+   "bonus": 2,
    "garantia_dias": 7,
    "checkout": "Hotmart",
    "video": false,
    "order_bump": null,
    "formato": "curso em vídeo",
-   "promessa": "Ensinar 9 sobremesas de travessa fáceis de produzir para aumentar as encomendas no Natal",
+   "promessa": "Receitas de sobremesas de travessa simples de produzir para encher a agenda de encomendas no Natal",
    "h1_hash": "49aa0ee27b21",
-   "lida_em": "2026-12-14"
+   "lida_em": "2026-12-21"
   }
  },
  "rafaeldomarketing.com.br": {
@@ -732,10 +733,10 @@
    "961446210285898": "Surpresa: pratos que parecem receitas comuns mas são livres de açúcar, glúten e lactose; a chef se apresenta como autora do livro.",
    "1747083726647332": "Surpresa: pratos que parecem receitas comuns mas são livres de açúcar, glúten e lactose; a chef se apresenta como autora do livro.",
    "1716309756279893": "Surpresa: pratos que parecem receitas comuns mas são livres de açúcar, glúten e lactose; a chef se apresenta como autora do livro.",
-   "1763537928082320": "Mostra pratos do dia a dia (bolo, pão, sobremesa) e provoca: dá para fazer tudo sem glúten, açúcar e lactose sem perder o sabor.",
-   "2197250638334184": "Pergunta se dá para ter bolo, pão e sobremesa gostosos sem glúten, açúcar e lactose, e defende que a restrição não precisa tirar o prazer.",
-   "2136840443582814": "Pergunta se dá para ter bolo, pão e sobremesa gostosos sem glúten, açúcar e lactose, defendendo que a restrição não tira o sabor.",
-   "4549256238619437": "Mostra que bolo, pão e sobremesa podem ficar gostosos mesmo sem glúten, açúcar e lactose"
+   "2634167047083432": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos.",
+   "1744654510738621": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos.",
+   "990739377213626": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos.",
+   "1233348319252028": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos."
   },
   "criativos": [
    {
@@ -771,39 +772,39 @@
     "gancho": "Surpresa: pratos que parecem receitas comuns mas são livres de açúcar, glúten e lactose; a chef se apresenta como autora do livro."
    },
    {
-    "id": "2197250638334184",
-    "inicio": "2026-11-18",
+    "id": "2634167047083432",
+    "inicio": "2026-12-18",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Pergunta se dá para ter bolo, pão e sobremesa gostosos sem glúten, açúcar e lactose, e defende que a restrição não precisa tirar o prazer."
+    "gancho": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos."
    },
    {
-    "id": "1763537928082320",
-    "inicio": "2026-11-15",
+    "id": "1744654510738621",
+    "inicio": "2026-12-18",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Mostra pratos do dia a dia (bolo, pão, sobremesa) e provoca: dá para fazer tudo sem glúten, açúcar e lactose sem perder o sabor."
+    "gancho": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos."
    },
    {
-    "id": "2136840443582814",
-    "inicio": "2026-11-10",
+    "id": "990739377213626",
+    "inicio": "2026-12-18",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Pergunta se dá para ter bolo, pão e sobremesa gostosos sem glúten, açúcar e lactose, defendendo que a restrição não tira o sabor."
+    "gancho": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos."
    },
    {
-    "id": "4549256238619437",
-    "inicio": "2026-09-29",
+    "id": "1233348319252028",
+    "inicio": "2026-12-18",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Mostra que bolo, pão e sobremesa podem ficar gostosos mesmo sem glúten, açúcar e lactose"
+    "gancho": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos."
    }
   ],
-  "criativos_em": "2026-12-14",
+  "criativos_em": "2026-12-21",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -815,17 +816,17 @@
    "garantia_dias": 15,
    "checkout": "Wiapy",
    "video": false,
-   "order_bump": null,
+   "order_bump": "plano superior de R$18 ao lado do básico",
    "formato": "material digital de receitas",
-   "promessa": "Um ano de receitas doces e salgadas sem açúcar, glúten e lactose para variar o cardápio sem perder o sabor",
+   "promessa": "Receitas para o ano inteiro sem açúcar, sem glúten e sem lactose",
    "h1_hash": "a73c7b94cd15",
-   "lida_em": "2026-12-14"
+   "lida_em": "2026-12-21"
   }
  },
  "temperamentosadois.com": {
   "ganchos": {},
   "criativos": [],
-  "criativos_em": "2026-11-19",
+  "criativos_em": "2026-12-21",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -837,22 +838,22 @@
    "checkout": "Kiwify",
    "video": false,
    "order_bump": null,
-   "formato": "PDF (ebook + caderno de 21 dias)",
-   "promessa": "Casal cristão descobre a combinação dos seus temperamentos e pratica 21 dias de exercícios a dois para transformar diferenças em conversa.",
+   "formato": "ebook + caderno de 21 dias",
+   "promessa": "Casal descobre a combinação dos seus temperamentos e pratica junto por 21 dias para transformar diferenças em diálogo",
    "h1_hash": "b3bafe2429a1",
-   "lida_em": "2026-11-19"
+   "lida_em": "2026-12-21"
   }
  },
  "quiz.maridosperfumes.com.br": {
   "ganchos": {
    "1035112109339090": "Fala com quem quer revender perfumes e cosméticos importados mas não sabe o primeiro passo; vende o ebook com fornecedores e escolha de produtos.",
-   "1122828270275954": "Antes de investir em estoque, saiba por onde começar: ebook com fornecedores, escolha de produtos e montagem da loja.",
-   "1428964876042243": "Pergunta direta a quem sonha com loja de perfumes importados e oferece um material reunindo os primeiros passos.",
    "29965386979718104": "Alerta para o prejuízo de começar na perfumaria sem direção e apresenta o curso como atalho",
-   "1877853690077529": "Chamado direto para começar a revender importados, com e-book que traz lista de fornecedores",
-   "1603865604907366": "Usa um perfume árabe muito procurado como isca para o e-book de fornecedores e primeiros passos",
-   "1354800176717483": "Fala com quem quer entrar em perfumes importados e árabes sem saber por onde começar; oferece e-book com fornecedores",
-   "1898268964710985": "Lista de benefícios da versão 2.0: fornecedores com margem alta, loja online e marketing, com bônus para quem compra no dia"
+   "1599728365505201": "Fala com quem quer empreender com perfume importado mas não sabe onde comprar nem como montar a loja; o ebook organiza esse começo.",
+   "1747769642991979": "Lista de promessas: fornecedores com margem alta, loja online vendendo rápido e táticas de marketing, com bônus para quem compra no dia.",
+   "2222524012473362": "Vende o ebook como atalho que junta fornecedores e estratégias para começar a revender importados.",
+   "1156066093706662": "Basta o celular e gostar de perfume: transforma o interesse em negócio, desde que se saiba onde comprar e como divulgar.",
+   "1164597269663240": "Fala com mães que precisam de renda extra sem sair de casa e mostra a revenda de importados como saída.",
+   "2497692207715394": "Puxa pelo preço de R$97 como porta de entrada para montar a própria revenda sem garimpar informação."
   },
   "criativos": [
    {
@@ -864,22 +865,6 @@
     "gancho": "Fala com quem quer revender perfumes e cosméticos importados mas não sabe o primeiro passo; vende o ebook com fornecedores e escolha de produtos."
    },
    {
-    "id": "1122828270275954",
-    "inicio": "2026-10-14",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Antes de investir em estoque, saiba por onde começar: ebook com fornecedores, escolha de produtos e montagem da loja."
-   },
-   {
-    "id": "1428964876042243",
-    "inicio": "2026-10-20",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Pergunta direta a quem sonha com loja de perfumes importados e oferece um material reunindo os primeiros passos."
-   },
-   {
     "id": "29965386979718104",
     "inicio": "2026-10-29",
     "copias": 5,
@@ -888,39 +873,55 @@
     "gancho": "Alerta para o prejuízo de começar na perfumaria sem direção e apresenta o curso como atalho"
    },
    {
-    "id": "1877853690077529",
-    "inicio": "2026-12-14",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Chamado direto para começar a revender importados, com e-book que traz lista de fornecedores"
-   },
-   {
-    "id": "1603865604907366",
-    "inicio": "2026-12-14",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Usa um perfume árabe muito procurado como isca para o e-book de fornecedores e primeiros passos"
-   },
-   {
-    "id": "1354800176717483",
-    "inicio": "2026-12-14",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Fala com quem quer entrar em perfumes importados e árabes sem saber por onde começar; oferece e-book com fornecedores"
-   },
-   {
-    "id": "1898268964710985",
-    "inicio": "2026-12-13",
+    "id": "1599728365505201",
+    "inicio": "2026-10-30",
     "copias": 5,
     "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Fala com quem quer empreender com perfume importado mas não sabe onde comprar nem como montar a loja; o ebook organiza esse começo."
+   },
+   {
+    "id": "1747769642991979",
+    "inicio": "2026-10-30",
+    "copias": 5,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Lista de promessas: fornecedores com margem alta, loja online vendendo rápido e táticas de marketing, com bônus para quem compra no dia."
+   },
+   {
+    "id": "2222524012473362",
+    "inicio": "2026-12-21",
+    "copias": 1,
+    "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Lista de benefícios da versão 2.0: fornecedores com margem alta, loja online e marketing, com bônus para quem compra no dia"
+    "gancho": "Vende o ebook como atalho que junta fornecedores e estratégias para começar a revender importados."
+   },
+   {
+    "id": "1156066093706662",
+    "inicio": "2026-12-21",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Basta o celular e gostar de perfume: transforma o interesse em negócio, desde que se saiba onde comprar e como divulgar."
+   },
+   {
+    "id": "1164597269663240",
+    "inicio": "2026-12-21",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Fala com mães que precisam de renda extra sem sair de casa e mostra a revenda de importados como saída."
+   },
+   {
+    "id": "2497692207715394",
+    "inicio": "2026-12-21",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Puxa pelo preço de R$97 como porta de entrada para montar a própria revenda sem garimpar informação."
    }
   ],
-  "criativos_em": "2026-12-14",
+  "criativos_em": "2026-12-21",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -933,9 +934,9 @@
    "video": false,
    "order_bump": null,
    "formato": "quiz de entrada",
-   "promessa": "Teste rápido que leva a um método para vender perfumes e cosméticos importados pela internet, de casa",
+   "promessa": "Teste rápido que leva a um método para revender perfumes e cosméticos importados pela internet, sem loja física",
    "h1_hash": null,
-   "lida_em": "2026-12-14"
+   "lida_em": "2026-12-21"
   }
  },
  "telmacristina.com": {
@@ -1502,11 +1503,7 @@
    "826038563837796": "IA genérica não serve ao engenheiro; skills prontas com norma brasileira transformam a IA em assistente técnico",
    "2558422067929928": "IA genérica não serve ao engenheiro; skills prontas com norma brasileira transformam a IA em assistente técnico",
    "4257629974502381": "IA genérica não serve ao engenheiro; skills prontas com norma brasileira transformam a IA em assistente técnico",
-   "1501219858480254": "IA genérica não serve ao engenheiro; skills prontas com norma brasileira transformam a IA em assistente técnico",
-   "1142071471766026": "Pacote de agentes e skills de IA para a rotina de projeto elétrico, com preço único e garantia citados no próprio anúncio",
-   "1785180459234497": "Pacote de agentes e skills de IA para a rotina de projeto elétrico, com preço único e garantia citados no próprio anúncio",
-   "1938856684190397": "Pacote de agentes e skills de IA para a rotina de projeto elétrico, com preço único e garantia citados no próprio anúncio",
-   "2367784013984269": "Pacote de agentes e skills de IA para a rotina de projeto elétrico, com preço único e garantia citados no próprio anúncio"
+   "1501219858480254": "IA genérica não serve ao engenheiro; skills prontas com norma brasileira transformam a IA em assistente técnico"
   },
   "criativos": [
    {
@@ -1540,56 +1537,24 @@
     "formato": "imagem",
     "grupo": "antigo",
     "gancho": "IA genérica não serve ao engenheiro; skills prontas com norma brasileira transformam a IA em assistente técnico"
-   },
-   {
-    "id": "1142071471766026",
-    "inicio": "2026-12-07",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Pacote de agentes e skills de IA para a rotina de projeto elétrico, com preço único e garantia citados no próprio anúncio"
-   },
-   {
-    "id": "1785180459234497",
-    "inicio": "2026-12-07",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Pacote de agentes e skills de IA para a rotina de projeto elétrico, com preço único e garantia citados no próprio anúncio"
-   },
-   {
-    "id": "1938856684190397",
-    "inicio": "2026-12-07",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Pacote de agentes e skills de IA para a rotina de projeto elétrico, com preço único e garantia citados no próprio anúncio"
-   },
-   {
-    "id": "2367784013984269",
-    "inicio": "2026-12-07",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Pacote de agentes e skills de IA para a rotina de projeto elétrico, com preço único e garantia citados no próprio anúncio"
    }
   ],
-  "criativos_em": "2026-12-14",
+  "criativos_em": "2026-12-21",
   "mudancas": [],
   "pagina": {
    "precos": [
     "R$57"
    ],
    "ancora": "R$197",
-   "bonus": null,
+   "bonus": 4,
    "garantia_dias": 7,
    "checkout": "Kavoo",
    "video": false,
    "order_bump": null,
-   "formato": "pacote de agentes e skills de IA",
-   "promessa": "Gerar rascunhos de memoriais, laudos e dimensionamentos elétricos com IA configurada pelas normas brasileiras",
+   "formato": "app com agentes de IA + planilhas",
+   "promessa": "Ferramenta de IA para o eletricista montar memoriais, laudos e propostas sem partir do zero",
    "h1_hash": "49b19d3eb7f1",
-   "lida_em": "2026-12-14"
+   "lida_em": "2026-12-21"
   }
  },
  "incantatoeducacao.com.br": {
@@ -1739,82 +1704,82 @@
  },
  "institutopsicologiatomista.com.br": {
   "ganchos": {
-   "1879131076591548": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado",
-   "1150303750923291": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado",
-   "996867556812209": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado",
-   "1489103423128757": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado",
-   "1443994484176189": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado",
-   "1702768391486529": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado",
-   "1467851825463100": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado",
-   "1186575243937756": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado"
+   "998151923372024": "Para psicólogos: catálogo de dezenas de vícios com exemplos clínicos para achar a raiz da queixa, com âncora de R$197 caindo para R$67.",
+   "2111760062785074": "Para psicólogos: catálogo de dezenas de vícios com exemplos clínicos para achar a raiz da queixa, com âncora de R$197 caindo para R$67.",
+   "1819579895944908": "Para psicólogos: catálogo de dezenas de vícios com exemplos clínicos para achar a raiz da queixa, com âncora de R$197 caindo para R$67.",
+   "1882231076129580": "Para psicólogos: catálogo de dezenas de vícios com exemplos clínicos para achar a raiz da queixa, com âncora de R$197 caindo para R$67.",
+   "1200505442424823": "Mesmo ângulo em vídeo novo: guia clínico de vícios para psicólogos, de R$197 por R$67.",
+   "916774634826548": "Mesmo ângulo em vídeo novo: guia clínico de vícios para psicólogos, de R$197 por R$67.",
+   "2366994227477554": "Mesmo ângulo em vídeo novo: guia clínico de vícios para psicólogos, de R$197 por R$67.",
+   "1206053768957041": "Mesmo ângulo em vídeo novo: guia clínico de vícios para psicólogos, de R$197 por R$67."
   },
   "criativos": [
    {
-    "id": "1879131076591548",
-    "inicio": "2026-11-18",
+    "id": "998151923372024",
+    "inicio": "2026-11-29",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "antigo",
+    "gancho": "Para psicólogos: catálogo de dezenas de vícios com exemplos clínicos para achar a raiz da queixa, com âncora de R$197 caindo para R$67."
+   },
+   {
+    "id": "2111760062785074",
+    "inicio": "2026-11-29",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado"
+    "gancho": "Para psicólogos: catálogo de dezenas de vícios com exemplos clínicos para achar a raiz da queixa, com âncora de R$197 caindo para R$67."
    },
    {
-    "id": "1150303750923291",
-    "inicio": "2026-11-18",
+    "id": "1819579895944908",
+    "inicio": "2026-11-29",
     "copias": 1,
-    "formato": "vídeo",
+    "formato": "imagem",
     "grupo": "antigo",
-    "gancho": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado"
+    "gancho": "Para psicólogos: catálogo de dezenas de vícios com exemplos clínicos para achar a raiz da queixa, com âncora de R$197 caindo para R$67."
    },
    {
-    "id": "996867556812209",
-    "inicio": "2026-11-18",
+    "id": "1882231076129580",
+    "inicio": "2026-11-29",
     "copias": 1,
-    "formato": "vídeo",
+    "formato": "imagem",
     "grupo": "antigo",
-    "gancho": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado"
+    "gancho": "Para psicólogos: catálogo de dezenas de vícios com exemplos clínicos para achar a raiz da queixa, com âncora de R$197 caindo para R$67."
    },
    {
-    "id": "1489103423128757",
-    "inicio": "2026-11-18",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado"
-   },
-   {
-    "id": "1443994484176189",
-    "inicio": "2026-12-11",
+    "id": "1200505442424823",
+    "inicio": "2026-12-21",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado"
+    "gancho": "Mesmo ângulo em vídeo novo: guia clínico de vícios para psicólogos, de R$197 por R$67."
    },
    {
-    "id": "1702768391486529",
-    "inicio": "2026-12-11",
+    "id": "916774634826548",
+    "inicio": "2026-12-21",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado"
+    "gancho": "Mesmo ângulo em vídeo novo: guia clínico de vícios para psicólogos, de R$197 por R$67."
    },
    {
-    "id": "1467851825463100",
-    "inicio": "2026-12-11",
+    "id": "2366994227477554",
+    "inicio": "2026-12-21",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado"
+    "gancho": "Mesmo ângulo em vídeo novo: guia clínico de vícios para psicólogos, de R$197 por R$67."
    },
    {
-    "id": "1186575243937756",
-    "inicio": "2026-12-11",
+    "id": "1206053768957041",
+    "inicio": "2026-12-21",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Questiona se o psicólogo entende a raiz da queixa do paciente; guia de consulta rápida com preço cheio riscado"
+    "gancho": "Mesmo ângulo em vídeo novo: guia clínico de vícios para psicólogos, de R$197 por R$67."
    }
   ],
-  "criativos_em": "2026-12-14",
+  "criativos_em": "2026-12-21",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -1826,63 +1791,63 @@
    "checkout": "Hotmart",
    "video": false,
    "order_bump": null,
-   "formato": "guia de consulta (PDF)",
-   "promessa": "Guia para o psicólogo identificar os padrões por trás da queixa do paciente e sair do atendimento superficial",
+   "formato": "material digital",
+   "promessa": "Guia de consulta rápida para psicólogos identificarem os vícios por trás das queixas dos pacientes",
    "h1_hash": null,
-   "lida_em": "2026-12-14"
+   "lida_em": "2026-12-21"
   }
  },
  "pordentrodomotor.com.br": {
   "ganchos": {
-   "2194003611470305": "Reversão de risco: garantia sem justificativa e e-book entregue por e-mail",
-   "1868021581050461": "Para quem se perde nos termos técnicos dos vídeos de preparação; e-book do básico ao avançado em linguagem de entusiasta",
-   "1016679608149361": "Para quem se perde nos termos técnicos dos vídeos de preparação; e-book do básico ao avançado em linguagem de entusiasta",
-   "1196689303316400": "Para quem se perde nos termos técnicos dos vídeos de preparação; e-book do básico ao avançado em linguagem de entusiasta",
-   "29704825672504620": "Gancho do 13º salário: em que ordem gastar no carro para não estragar o motor"
+   "2015067863210780": "Para quem se perde nos termos técnicos dos vídeos de preparação; o ebook vai do básico ao avançado por R$47,90.",
+   "1750701346720927": "Compara dois tipos de coletor de escape e explica qual rende mais no uso de rua.",
+   "1497037465727517": "Qual peça vale comprar primeiro e o que é só conversa de vendedor.",
+   "1158097753668748": "Alerta de três cuidados antes de instalar turbo no carro.",
+   "1159561866449195": "Ordem certa da preparação: base, alimentação, ignição e só no fim potência."
   },
   "criativos": [
    {
-    "id": "2194003611470305",
-    "inicio": "2026-11-16",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Reversão de risco: garantia sem justificativa e e-book entregue por e-mail"
-   },
-   {
-    "id": "1868021581050461",
-    "inicio": "2026-11-24",
-    "copias": 2,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Para quem se perde nos termos técnicos dos vídeos de preparação; e-book do básico ao avançado em linguagem de entusiasta"
-   },
-   {
-    "id": "1016679608149361",
-    "inicio": "2026-11-24",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Para quem se perde nos termos técnicos dos vídeos de preparação; e-book do básico ao avançado em linguagem de entusiasta"
-   },
-   {
-    "id": "1196689303316400",
+    "id": "2015067863210780",
     "inicio": "2026-12-01",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Para quem se perde nos termos técnicos dos vídeos de preparação; e-book do básico ao avançado em linguagem de entusiasta"
+    "gancho": "Para quem se perde nos termos técnicos dos vídeos de preparação; o ebook vai do básico ao avançado por R$47,90."
    },
    {
-    "id": "29704825672504620",
-    "inicio": "2026-12-13",
+    "id": "1750701346720927",
+    "inicio": "2026-12-20",
     "copias": 1,
-    "formato": "vídeo",
+    "formato": "imagem",
+    "grupo": "antigo",
+    "gancho": "Compara dois tipos de coletor de escape e explica qual rende mais no uso de rua."
+   },
+   {
+    "id": "1497037465727517",
+    "inicio": "2026-12-20",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "antigo",
+    "gancho": "Qual peça vale comprar primeiro e o que é só conversa de vendedor."
+   },
+   {
+    "id": "1158097753668748",
+    "inicio": "2026-12-20",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "antigo",
+    "gancho": "Alerta de três cuidados antes de instalar turbo no carro."
+   },
+   {
+    "id": "1159561866449195",
+    "inicio": "2026-12-20",
+    "copias": 1,
+    "formato": "imagem",
     "grupo": "novo",
-    "gancho": "Gancho do 13º salário: em que ordem gastar no carro para não estragar o motor"
+    "gancho": "Ordem certa da preparação: base, alimentação, ignição e só no fim potência."
    }
   ],
-  "criativos_em": "2026-12-14",
+  "criativos_em": "2026-12-21",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -1890,21 +1855,21 @@
     "R$97"
    ],
    "ancora": "R$151,60",
-   "bonus": null,
+   "bonus": 5,
    "garantia_dias": 7,
    "checkout": "Hotmart",
    "video": false,
-   "order_bump": "combo com materiais extras por R$97",
-   "formato": "ebook PDF",
-   "promessa": "Explicar em linguagem simples o que cada modificação no carro faz, para não gastar com peça inútil",
+   "order_bump": null,
+   "formato": "ebook PDF + combo de guias",
+   "promessa": "Ebook para entusiasta entender cada peça de preparação automotiva antes de gastar dinheiro",
    "h1_hash": "34cbebe2b027",
-   "lida_em": "2026-12-14"
+   "lida_em": "2026-12-21"
   }
  },
  "formuladaschaves.kpages.online": {
   "ganchos": {},
   "criativos": [],
-  "criativos_em": "2026-12-14",
+  "criativos_em": "2026-12-21",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -1914,12 +1879,12 @@
    "bonus": null,
    "garantia_dias": null,
    "checkout": "Hotmart",
-   "video": true,
+   "video": false,
    "order_bump": null,
    "formato": "guia digital",
-   "promessa": "Reunir em um guia os arquivos e procedimentos testados para o chaveiro sair do serviço residencial e codificar chaves de carro",
+   "promessa": "Guia para o chaveiro sair das chaves residenciais e passar a codificar chaves de carro",
    "h1_hash": "d2b1bcf3309d",
-   "lida_em": "2026-12-14"
+   "lida_em": "2026-12-21"
   }
  },
  "pb.larigps.com.br": {
@@ -1939,6 +1904,180 @@
    "promessa": "Quiz que diagnostica o que impede a pessoa de viajar mais e leva a um método de milhas",
    "h1_hash": "c12e8f8489c0",
    "lida_em": "2026-12-14"
+  }
+ },
+ "apostila.sabonetelucrativo.com.br": {
+  "ganchos": {
+   "981326414522631": "Tira o medo de quem nunca fez sabonete: diz que basta um roteiro com dezenas de receitas, fornecedores e suporte para começar.",
+   "2629400580912557": "Tira o medo de quem nunca fez sabonete: diz que basta um roteiro com dezenas de receitas, fornecedores e suporte para começar.",
+   "1743547756708584": "Tira o medo de quem nunca fez sabonete: diz que basta um roteiro com dezenas de receitas, fornecedores e suporte para começar.",
+   "2682900978794871": "Tira o medo de quem nunca fez sabonete: diz que basta um roteiro com dezenas de receitas, fornecedores e suporte para começar.",
+   "1822145669072143": "Gancho de virada de ano: usa as metas de fim de ano (renda extra, hobby, negócio próprio) para vender a saboaria como recomeço.",
+   "2433007344107385": "Gancho de virada de ano: usa as metas de fim de ano (renda extra, hobby, negócio próprio) para vender a saboaria como recomeço.",
+   "1418317040151561": "Gancho de virada de ano: usa as metas de fim de ano (renda extra, hobby, negócio próprio) para vender a saboaria como recomeço.",
+   "1619907219943420": "Gancho de virada de ano: usa as metas de fim de ano (renda extra, hobby, negócio próprio) para vender a saboaria como recomeço."
+  },
+  "criativos": [
+   {
+    "id": "981326414522631",
+    "inicio": "2026-11-05",
+    "copias": 2,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Tira o medo de quem nunca fez sabonete: diz que basta um roteiro com dezenas de receitas, fornecedores e suporte para começar."
+   },
+   {
+    "id": "2629400580912557",
+    "inicio": "2026-11-05",
+    "copias": 2,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Tira o medo de quem nunca fez sabonete: diz que basta um roteiro com dezenas de receitas, fornecedores e suporte para começar."
+   },
+   {
+    "id": "1743547756708584",
+    "inicio": "2026-11-05",
+    "copias": 2,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Tira o medo de quem nunca fez sabonete: diz que basta um roteiro com dezenas de receitas, fornecedores e suporte para começar."
+   },
+   {
+    "id": "2682900978794871",
+    "inicio": "2026-11-05",
+    "copias": 2,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Tira o medo de quem nunca fez sabonete: diz que basta um roteiro com dezenas de receitas, fornecedores e suporte para começar."
+   },
+   {
+    "id": "1822145669072143",
+    "inicio": "2026-12-17",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Gancho de virada de ano: usa as metas de fim de ano (renda extra, hobby, negócio próprio) para vender a saboaria como recomeço."
+   },
+   {
+    "id": "2433007344107385",
+    "inicio": "2026-12-16",
+    "copias": 2,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Gancho de virada de ano: usa as metas de fim de ano (renda extra, hobby, negócio próprio) para vender a saboaria como recomeço."
+   },
+   {
+    "id": "1418317040151561",
+    "inicio": "2026-12-11",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Gancho de virada de ano: usa as metas de fim de ano (renda extra, hobby, negócio próprio) para vender a saboaria como recomeço."
+   },
+   {
+    "id": "1619907219943420",
+    "inicio": "2026-12-11",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Gancho de virada de ano: usa as metas de fim de ano (renda extra, hobby, negócio próprio) para vender a saboaria como recomeço."
+   }
+  ],
+  "criativos_em": "2026-12-21",
+  "mudancas": [],
+  "pagina": {
+   "precos": [
+    "R$49,90"
+   ],
+   "ancora": "R$97",
+   "bonus": 5,
+   "garantia_dias": 7,
+   "checkout": "Hotmart",
+   "video": false,
+   "order_bump": null,
+   "formato": "apostila digital + comunidade com suporte",
+   "promessa": "Iniciante aprende a fazer sabonetes terapêuticos para vender como renda extra, com receitas prontas e suporte de professores",
+   "h1_hash": "7051ecd6c8a0",
+   "lida_em": "2026-12-21"
+  }
+ },
+ "passospelomundo.com.br": {
+  "ganchos": {
+   "1949244952727411": "Conta de preço: cada guia de cidade espanhola custa R$57 e, com pouco a mais, leva o guia do país inteiro.",
+   "1510754434575499": "Para quem planeja a Espanha: três guias digitais com roteiro, hospedagem, comida e transporte.",
+   "1867994001020004": "Autoridade pessoal (morou no país e estudou turismo) mais a conta de economia do guia completo contra os avulsos.",
+   "1715124076807763": "Dica de viagem em vídeo que termina chamando para baixar o roteiro de Madri ou da Espanha.",
+   "2275896336609432": "Post de roteiro para salvar, com convite ao guia dia a dia de Madri e ao pacote da Espanha.",
+   "1170616742422049": "Itália: o roteiro que o autor queria ter na primeira viagem, com chamada para comentar e receber o link."
+  },
+  "criativos": [
+   {
+    "id": "1949244952727411",
+    "inicio": "2026-12-14",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Conta de preço: cada guia de cidade espanhola custa R$57 e, com pouco a mais, leva o guia do país inteiro."
+   },
+   {
+    "id": "1510754434575499",
+    "inicio": "2026-12-14",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Para quem planeja a Espanha: três guias digitais com roteiro, hospedagem, comida e transporte."
+   },
+   {
+    "id": "1867994001020004",
+    "inicio": "2026-12-17",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Autoridade pessoal (morou no país e estudou turismo) mais a conta de economia do guia completo contra os avulsos."
+   },
+   {
+    "id": "1715124076807763",
+    "inicio": "2026-12-20",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Dica de viagem em vídeo que termina chamando para baixar o roteiro de Madri ou da Espanha."
+   },
+   {
+    "id": "2275896336609432",
+    "inicio": "2026-12-20",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "novo",
+    "gancho": "Post de roteiro para salvar, com convite ao guia dia a dia de Madri e ao pacote da Espanha."
+   },
+   {
+    "id": "1170616742422049",
+    "inicio": "2026-12-20",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Itália: o roteiro que o autor queria ter na primeira viagem, com chamada para comentar e receber o link."
+   }
+  ],
+  "criativos_em": "2026-12-21",
+  "mudancas": [],
+  "pagina": {
+   "precos": [
+    "R$57",
+    "R$67",
+    "R$77"
+   ],
+   "ancora": null,
+   "bonus": null,
+   "garantia_dias": 7,
+   "checkout": "Eduzz",
+   "video": false,
+   "order_bump": "outro guia de cidade com 30% de desconto no checkout",
+   "formato": "guias digitais de viagem",
+   "promessa": "Roteiros de viagem dia a dia por destino, com mapas, onde comer e onde ficar",
+   "h1_hash": null,
+   "lida_em": "2026-12-21"
   }
  }
 }

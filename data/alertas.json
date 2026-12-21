@@ -1,5 +1,77 @@
 [
  {
+  "d": "2026-12-21",
+  "dominio": "saizenschool.com.br",
+  "id": "mr-saiz3n-saizenschool",
+  "anunciante": "Mr Saiz3n",
+  "tipo": "fogo",
+  "texto": "Entrou no 🔥: 37 anúncios, 1 anunciante, anúncio mais antigo com 6 dias."
+ },
+ {
+  "d": "2026-12-21",
+  "dominio": "eduliv.com.br",
+  "id": "paulo-froes-eduliv",
+  "anunciante": "Paulo Fróes",
+  "tipo": "fogo",
+  "texto": "Entrou no 🔥: 28 anúncios, 1 anunciante, anúncio mais antigo com 9 dias."
+ },
+ {
+  "d": "2026-12-21",
+  "dominio": "lp.forumtelecombr.com.br",
+  "id": "forum-telecom-lp",
+  "anunciante": "Fórum Telecom",
+  "tipo": "fogo",
+  "texto": "Entrou no 🔥: 53 anúncios, 1 anunciante, anúncio mais antigo com 8 dias."
+ },
+ {
+  "d": "2026-12-21",
+  "dominio": "as365receitascheflu.lovable.app",
+  "id": "luana-oliveira-as365receitascheflu",
+  "anunciante": "Luana Oliveira",
+  "tipo": "subiu",
+  "texto": "Anúncios ativos subiram de 38 para 59 em um dia."
+ },
+ {
+  "d": "2026-12-21",
+  "dominio": "organizecomju.com.br",
+  "id": "organize-com-ju-organizecomju",
+  "anunciante": "Organize com Ju",
+  "tipo": "fogo",
+  "texto": "Entrou no 🔥: 34 anúncios, 1 anunciante, anúncio mais antigo com 16 dias."
+ },
+ {
+  "d": "2026-12-21",
+  "dominio": "alinecustodio.com.br",
+  "id": "aline-custodio-penteados-alinecustodio",
+  "anunciante": "Aline Custodio Penteados",
+  "tipo": "pagina",
+  "texto": "Página de vendas mudou o preço: R$1.197 → R$47."
+ },
+ {
+  "d": "2026-12-21",
+  "dominio": "alinecustodio.com.br",
+  "id": "aline-custodio-penteados-alinecustodio",
+  "anunciante": "Aline Custodio Penteados",
+  "tipo": "pagina",
+  "texto": "Página de vendas mudou a headline."
+ },
+ {
+  "d": "2026-12-21",
+  "dominio": "eletric.powerbots.online",
+  "id": "powerbots-eletric",
+  "anunciante": "Powerbots",
+  "tipo": "caiu",
+  "texto": "Anúncios ativos caíram de 9 para 4 em um dia."
+ },
+ {
+  "d": "2026-12-21",
+  "dominio": "nucleoedifica.com.br",
+  "id": "renato-edifica-construcoes-e-reformas-nucleoedifica",
+  "anunciante": "Renato Edifica - Construções e Reformas.",
+  "tipo": "zerou",
+  "texto": "Zerou: tinha 9 anúncios ativos e hoje não tem nenhum."
+ },
+ {
   "d": "2026-12-14",
   "dominio": "passospelomundo.com.br",
   "id": "passos-pelo-mundo-passospelomundo",
