@@ -1,5 +1,45 @@
 [
  {
+  "d": "2026-12-28",
+  "dominio": "eliteaisolutions.com.br",
+  "id": "elite-ai-solutions-eliteaisolutions",
+  "anunciante": "Elite AI Solutions",
+  "tipo": "fogo",
+  "texto": "Entrou no 🔥: 7 anúncios, 1 anunciante, anúncio mais antigo com 7 dias."
+ },
+ {
+  "d": "2026-12-28",
+  "dominio": "vortex-dynamiclean.lovable.app",
+  "id": "bernardo-poletti-vortex-dynamiclean",
+  "anunciante": "Bernardo Poletti",
+  "tipo": "fogo",
+  "texto": "Entrou no 🔥: 530 anúncios, 1 anunciante, anúncio mais antigo com 9 dias."
+ },
+ {
+  "d": "2026-12-28",
+  "dominio": "hairproacademy.com.br",
+  "id": "hairpro-academy-hairproacademy",
+  "anunciante": "HairPro Academy",
+  "tipo": "fogo",
+  "texto": "Entrou no 🔥: 3 anúncios, 1 anunciante, anúncio mais antigo com 11 dias."
+ },
+ {
+  "d": "2026-12-28",
+  "dominio": "deborazagohair.com.br",
+  "id": "debora-zago-hair-deborazagohair",
+  "anunciante": "Débora Zago Hair",
+  "tipo": "caiu",
+  "texto": "Anúncios ativos caíram de 73 para 9 em um dia."
+ },
+ {
+  "d": "2026-12-28",
+  "dominio": "aisnemorelli.com.br",
+  "id": "aisne-morelli-aisnemorelli",
+  "anunciante": "Aisne morelli",
+  "tipo": "caiu",
+  "texto": "Anúncios ativos caíram de 29 para 6 em um dia."
+ },
+ {
   "d": "2026-12-21",
   "dominio": "saizenschool.com.br",
   "id": "mr-saiz3n-saizenschool",
@@ -406,45 +446,5 @@
   "anunciante": "Aline Custodio Penteados",
   "tipo": "zerou",
   "texto": "Zerou: tinha 5 anúncios ativos e hoje não tem nenhum."
- },
- {
-  "d": "2026-11-12",
-  "dominio": "rafaeldomarketing.com.br",
-  "id": "rafael-do-marketing-rafaeldomarketing",
-  "anunciante": "Rafael do Marketing",
-  "tipo": "fogo",
-  "texto": "Entrou no 🔥: 9 anúncios, 1 anunciante, anúncio mais antigo com 17 dias."
- },
- {
-  "d": "2026-11-12",
-  "dominio": "aisnemorelli.com.br",
-  "id": "aisne-morelli-aisnemorelli",
-  "anunciante": "Aisne morelli",
-  "tipo": "anunciantes",
-  "texto": "Mais gente rodando o domínio: 0 → 1 anunciantes."
- },
- {
-  "d": "2026-11-12",
-  "dominio": "ebook.acessibilidadearquitetonica.com",
-  "id": "acessibilidade-aplicada-ebook",
-  "anunciante": "Acessibilidade Aplicada",
-  "tipo": "pagina",
-  "texto": "Página de vendas mudou a headline."
- },
- {
-  "d": "2026-11-11",
-  "dominio": "nucleoedifica.com.br",
-  "id": "renato-edifica-construcoes-e-reformas-nucleoedifica",
-  "anunciante": "Renato Edifica - Construções e Reformas.",
-  "tipo": "caiu",
-  "texto": "Anúncios ativos caíram de 44 para 29 em um dia."
- },
- {
-  "d": "2026-11-11",
-  "dominio": "aisnemorelli.com.br",
-  "id": "aisne-morelli-aisnemorelli",
-  "anunciante": "Aisne morelli",
-  "tipo": "zerou",
-  "texto": "Zerou: tinha 170 anúncios ativos e hoje não tem nenhum."
  }
 ]

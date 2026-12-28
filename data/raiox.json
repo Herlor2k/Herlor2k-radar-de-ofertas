@@ -2,7 +2,7 @@
  "alinecustodio.com.br": {
   "ganchos": {},
   "criativos": [],
-  "criativos_em": "2026-12-21",
+  "criativos_em": "2026-12-28",
   "mudancas": [
    {
     "d": "2026-12-07",
@@ -33,26 +33,17 @@
    "checkout": null,
    "video": false,
    "order_bump": null,
-   "formato": "curso online com 3 aulas ao vivo e gravação",
-   "promessa": "Imersão curta online para aprender penteados profissionais, com acesso às gravações por um tempo",
+   "formato": "curso online (3 aulas gravadas)",
+   "promessa": "Penteados profissionais, incluindo de noiva, do preparo ao acabamento em poucas aulas online",
    "h1_hash": "b8258d2ea6cd",
-   "lida_em": "2026-12-21"
+   "lida_em": "2026-12-28"
   }
  },
  "ebook.acessibilidadearquitetonica.com": {
   "ganchos": {
-   "1617649313111616": "Mesma fórmula para um segundo livro, sobre calçadas acessíveis, também de R$67 por R$19,90.",
    "939937932414223": "Mesma fórmula para um segundo livro, sobre calçadas acessíveis, também de R$67 por R$19,90."
   },
   "criativos": [
-   {
-    "id": "1617649313111616",
-    "inicio": "2026-06-09",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Mesma fórmula para um segundo livro, sobre calçadas acessíveis, também de R$67 por R$19,90."
-   },
    {
     "id": "939937932414223",
     "inicio": "2026-06-09",
@@ -62,7 +53,7 @@
     "gancho": "Mesma fórmula para um segundo livro, sobre calçadas acessíveis, também de R$67 por R$19,90."
    }
   ],
-  "criativos_em": "2026-12-21",
+  "criativos_em": "2026-12-28",
   "mudancas": [
    {
     "d": "2026-11-12",
@@ -77,20 +68,20 @@
    ],
    "ancora": "R$67",
    "bonus": null,
-   "garantia_dias": null,
+   "garantia_dias": 7,
    "checkout": null,
    "video": false,
    "order_bump": null,
-   "formato": "manual visual (ebook)",
-   "promessa": "Manual visual que traduz a norma de acessibilidade em cotas e comparações para o projeto não ser reprovado",
+   "formato": "PDF (ebook)",
+   "promessa": "Pranchas visuais com os pontos da norma de acessibilidade que mais reprovam projetos, comparando erro e solução",
    "h1_hash": "247394d872d1",
-   "lida_em": "2026-12-21"
+   "lida_em": "2026-12-28"
   }
  },
  "nucleoedifica.com.br": {
   "ganchos": {},
   "criativos": [],
-  "criativos_em": "2026-12-21",
+  "criativos_em": "2026-12-28",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -103,9 +94,9 @@
    "video": false,
    "order_bump": null,
    "formato": "curso em vídeo (5 aulas)",
-   "promessa": "Aprender a ler e interpretar plantas e projetos arquitetônicos",
+   "promessa": "Aprender a ler e interpretar plantas de obra em poucos dias, mesmo sem experiência",
    "h1_hash": "049d21781e1c",
-   "lida_em": "2026-12-21"
+   "lida_em": "2026-12-28"
   }
  },
  "mineirodasvendas.com.br": {
@@ -490,53 +481,51 @@
    "checkout": "Hotmart",
    "video": false,
    "order_bump": null,
-   "formato": "minicurso em vídeo + apostila",
-   "promessa": "Aprender a criar perfumes de forma segura em cerca de uma hora",
+   "formato": "videoaulas + apostila PDF",
+   "promessa": "Criar perfumes caseiros (body splash e parfum) com segurança e pouco desperdício em cerca de uma hora",
    "h1_hash": "4d575f9fe3ff",
-   "lida_em": "2026-12-21"
+   "lida_em": "2026-12-28"
   },
   "ganchos": {
-   "1543516614078327": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar.",
-   "961331020137658": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar.",
-   "1699194974551219": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar.",
-   "2213894979411274": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar.",
    "1784708642679284": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar.",
    "28283123111339424": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material",
    "1445335400810813": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material",
-   "835605066277535": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material."
+   "835605066277535": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material.",
+   "4205657806391486": "Outro produto da mesma autora: guia de 20 receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material.",
+   "2330753374331502": "Outro produto da mesma autora: guia de 20 receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material."
   },
   "criativos": [
    {
-    "id": "1543516614078327",
-    "inicio": "2026-06-06",
+    "id": "4205657806391486",
+    "inicio": "2026-09-22",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar."
+    "gancho": "Outro produto da mesma autora: guia de 20 receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material."
    },
    {
-    "id": "961331020137658",
-    "inicio": "2026-06-07",
+    "id": "2330753374331502",
+    "inicio": "2026-09-22",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar."
+    "gancho": "Outro produto da mesma autora: guia de 20 receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material."
    },
    {
-    "id": "1699194974551219",
-    "inicio": "2026-06-07",
+    "id": "835605066277535",
+    "inicio": "2026-09-22",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar."
+    "gancho": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material."
    },
    {
-    "id": "2213894979411274",
-    "inicio": "2026-06-15",
+    "id": "1445335400810813",
+    "inicio": "2026-09-22",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e desperdiçar material ao começar."
+    "gancho": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material"
    },
    {
     "id": "1784708642679284",
@@ -553,104 +542,88 @@
     "formato": "vídeo",
     "grupo": "novo",
     "gancho": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material"
-   },
-   {
-    "id": "1445335400810813",
-    "inicio": "2026-09-22",
-    "copias": 2,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material"
-   },
-   {
-    "id": "835605066277535",
-    "inicio": "2026-09-22",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Outro produto do mesmo anunciante: guia de receitas de sabonete glicerinado para quem tem medo de errar e perder material."
    }
   ],
-  "criativos_em": "2026-12-21"
+  "criativos_em": "2026-12-28"
  },
  "mayaracamposconfeitaria.com.br": {
   "ganchos": {
-   "1382143717038112": "Abertura de inscrições do curso de sobremesas na travessa, listando os sabores e mirando quem quer vender doces no Natal.",
-   "1823075858696070": "Abertura de inscrições do curso de sobremesas na travessa, listando os sabores e mirando quem quer vender doces no Natal.",
-   "1442835937990479": "Abertura de inscrições do curso de sobremesas na travessa, listando os sabores e mirando quem quer vender doces no Natal.",
-   "1603460408181630": "Anuncia inscrições abertas listando os sabores de sobremesa de travessa que dá para vender no Natal.",
-   "1406787388285876": "Anuncia inscrições abertas e lista as 9 sobremesas de travessa pensadas para vender no Natal",
-   "1407712541552503": "Apelo afetivo: surpreender a família na ceia de Natal com sobremesas bonitas feitas em casa",
-   "1664781291733925": "Apelo afetivo: surpreender a família na ceia de Natal com sobremesas bonitas feitas em casa",
-   "2354725262021980": "Apelo afetivo: surpreender a família na ceia de Natal com sobremesas bonitas feitas em casa"
+   "878536088586145": "Usa a virada do ano como janela para começar a faturar com encomendas de doces; apresenta o curso de nove sobremesas em travessa.",
+   "4227595234198593": "Apelo afetivo: uma sobremesa bonita para reunir a família no Natal, levando ao curso de nove receitas em travessa.",
+   "1290895719801532": "Apelo afetivo: uma sobremesa bonita para reunir a família no Natal, levando ao curso de nove receitas em travessa.",
+   "1648827293538027": "Apelo afetivo: uma sobremesa bonita para reunir a família no Natal, levando ao curso de nove receitas em travessa.",
+   "2621002911698746": "Anuncia matrículas abertas listando os nove sabores do curso, com foco em produzir para vender no Natal.",
+   "1547172330598874": "Anuncia matrículas abertas listando os nove sabores do curso, com foco em produzir para vender no Natal.",
+   "1687364753070706": "Anuncia matrículas abertas listando os nove sabores do curso, com foco em produzir para vender no Natal.",
+   "1530924655801499": "Anuncia matrículas abertas listando os nove sabores do curso, com foco em produzir para vender no Natal."
   },
   "criativos": [
    {
-    "id": "1382143717038112",
-    "inicio": "2026-10-07",
-    "copias": 3,
+    "id": "878536088586145",
+    "inicio": "2026-10-11",
+    "copias": 8,
     "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Abertura de inscrições do curso de sobremesas na travessa, listando os sabores e mirando quem quer vender doces no Natal."
+    "gancho": "Usa a virada do ano como janela para começar a faturar com encomendas de doces; apresenta o curso de nove sobremesas em travessa."
    },
    {
-    "id": "1823075858696070",
-    "inicio": "2026-10-07",
-    "copias": 3,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Abertura de inscrições do curso de sobremesas na travessa, listando os sabores e mirando quem quer vender doces no Natal."
-   },
-   {
-    "id": "1442835937990479",
-    "inicio": "2026-10-07",
-    "copias": 3,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Abertura de inscrições do curso de sobremesas na travessa, listando os sabores e mirando quem quer vender doces no Natal."
-   },
-   {
-    "id": "1603460408181630",
-    "inicio": "2026-10-07",
-    "copias": 2,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Anuncia inscrições abertas listando os sabores de sobremesa de travessa que dá para vender no Natal."
-   },
-   {
-    "id": "1406787388285876",
-    "inicio": "2026-10-14",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Anuncia inscrições abertas e lista as 9 sobremesas de travessa pensadas para vender no Natal"
-   },
-   {
-    "id": "1407712541552503",
+    "id": "4227595234198593",
     "inicio": "2026-10-11",
     "copias": 1,
     "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Apelo afetivo: surpreender a família na ceia de Natal com sobremesas bonitas feitas em casa"
+    "grupo": "antigo",
+    "gancho": "Apelo afetivo: uma sobremesa bonita para reunir a família no Natal, levando ao curso de nove receitas em travessa."
    },
    {
-    "id": "1664781291733925",
+    "id": "1290895719801532",
     "inicio": "2026-10-11",
     "copias": 1,
     "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Apelo afetivo: surpreender a família na ceia de Natal com sobremesas bonitas feitas em casa"
+    "grupo": "antigo",
+    "gancho": "Apelo afetivo: uma sobremesa bonita para reunir a família no Natal, levando ao curso de nove receitas em travessa."
    },
    {
-    "id": "2354725262021980",
+    "id": "1648827293538027",
     "inicio": "2026-10-11",
     "copias": 1,
     "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Apelo afetivo: uma sobremesa bonita para reunir a família no Natal, levando ao curso de nove receitas em travessa."
+   },
+   {
+    "id": "2621002911698746",
+    "inicio": "2026-12-28",
+    "copias": 1,
+    "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Apelo afetivo: surpreender a família na ceia de Natal com sobremesas bonitas feitas em casa"
+    "gancho": "Anuncia matrículas abertas listando os nove sabores do curso, com foco em produzir para vender no Natal."
+   },
+   {
+    "id": "1547172330598874",
+    "inicio": "2026-12-28",
+    "copias": 3,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Anuncia matrículas abertas listando os nove sabores do curso, com foco em produzir para vender no Natal."
+   },
+   {
+    "id": "1687364753070706",
+    "inicio": "2026-12-28",
+    "copias": 3,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Anuncia matrículas abertas listando os nove sabores do curso, com foco em produzir para vender no Natal."
+   },
+   {
+    "id": "1530924655801499",
+    "inicio": "2026-12-28",
+    "copias": 3,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Anuncia matrículas abertas listando os nove sabores do curso, com foco em produzir para vender no Natal."
    }
   ],
-  "criativos_em": "2026-12-21",
+  "criativos_em": "2026-12-28",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -663,9 +636,9 @@
    "video": false,
    "order_bump": null,
    "formato": "curso em vídeo",
-   "promessa": "Receitas de sobremesas de travessa simples de produzir para encher a agenda de encomendas no Natal",
+   "promessa": "Nove sobremesas de travessa com receita e montagem para pegar encomendas de Natal",
    "h1_hash": "49aa0ee27b21",
-   "lida_em": "2026-12-21"
+   "lida_em": "2026-12-28"
   }
  },
  "rafaeldomarketing.com.br": {
@@ -733,10 +706,10 @@
    "961446210285898": "Surpresa: pratos que parecem receitas comuns mas são livres de açúcar, glúten e lactose; a chef se apresenta como autora do livro.",
    "1747083726647332": "Surpresa: pratos que parecem receitas comuns mas são livres de açúcar, glúten e lactose; a chef se apresenta como autora do livro.",
    "1716309756279893": "Surpresa: pratos que parecem receitas comuns mas são livres de açúcar, glúten e lactose; a chef se apresenta como autora do livro.",
-   "2634167047083432": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos.",
-   "1744654510738621": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos.",
-   "990739377213626": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos.",
-   "1233348319252028": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos."
+   "30449866367948294": "Espanto de que pratos comuns (bolo, pizza, lasanha) saem sem açúcar, glúten e lactose; apresenta o livro de receitas da chef.",
+   "1175823898192388": "Espanto de que pratos comuns (bolo, pizza, lasanha) saem sem açúcar, glúten e lactose; apresenta o livro de receitas da chef.",
+   "1175236135366577": "Espanto de que pratos comuns (bolo, pizza, lasanha) saem sem açúcar, glúten e lactose; apresenta o livro de receitas da chef.",
+   "1224112573621890": "Espanto de que pratos comuns (bolo, pizza, lasanha) saem sem açúcar, glúten e lactose; apresenta o livro de receitas da chef."
   },
   "criativos": [
    {
@@ -772,39 +745,39 @@
     "gancho": "Surpresa: pratos que parecem receitas comuns mas são livres de açúcar, glúten e lactose; a chef se apresenta como autora do livro."
    },
    {
-    "id": "2634167047083432",
-    "inicio": "2026-12-18",
+    "id": "30449866367948294",
+    "inicio": "2026-12-22",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos."
+    "gancho": "Espanto de que pratos comuns (bolo, pizza, lasanha) saem sem açúcar, glúten e lactose; apresenta o livro de receitas da chef."
    },
    {
-    "id": "1744654510738621",
-    "inicio": "2026-12-18",
+    "id": "1175823898192388",
+    "inicio": "2026-12-22",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos."
+    "gancho": "Espanto de que pratos comuns (bolo, pizza, lasanha) saem sem açúcar, glúten e lactose; apresenta o livro de receitas da chef."
    },
    {
-    "id": "990739377213626",
-    "inicio": "2026-12-18",
+    "id": "1175236135366577",
+    "inicio": "2026-12-22",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos."
+    "gancho": "Espanto de que pratos comuns (bolo, pizza, lasanha) saem sem açúcar, glúten e lactose; apresenta o livro de receitas da chef."
    },
    {
-    "id": "1233348319252028",
-    "inicio": "2026-12-18",
+    "id": "1224112573621890",
+    "inicio": "2026-12-22",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Quebra a ideia de que comida sem glúten, açúcar e lactose é sem graça, mostrando bolo, pão e doce que seguem gostosos."
+    "gancho": "Espanto de que pratos comuns (bolo, pizza, lasanha) saem sem açúcar, glúten e lactose; apresenta o livro de receitas da chef."
    }
   ],
-  "criativos_em": "2026-12-21",
+  "criativos_em": "2026-12-28",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -816,11 +789,11 @@
    "garantia_dias": 15,
    "checkout": "Wiapy",
    "video": false,
-   "order_bump": "plano superior de R$18 ao lado do básico",
-   "formato": "material digital de receitas",
-   "promessa": "Receitas para o ano inteiro sem açúcar, sem glúten e sem lactose",
+   "order_bump": null,
+   "formato": "livro digital de receitas",
+   "promessa": "Centenas de receitas ilustradas sem açúcar, glúten e lactose com acesso vitalício",
    "h1_hash": "a73c7b94cd15",
-   "lida_em": "2026-12-21"
+   "lida_em": "2026-12-28"
   }
  },
  "temperamentosadois.com": {
@@ -847,81 +820,81 @@
  "quiz.maridosperfumes.com.br": {
   "ganchos": {
    "1035112109339090": "Fala com quem quer revender perfumes e cosméticos importados mas não sabe o primeiro passo; vende o ebook com fornecedores e escolha de produtos.",
-   "29965386979718104": "Alerta para o prejuízo de começar na perfumaria sem direção e apresenta o curso como atalho",
-   "1599728365505201": "Fala com quem quer empreender com perfume importado mas não sabe onde comprar nem como montar a loja; o ebook organiza esse começo.",
-   "1747769642991979": "Lista de promessas: fornecedores com margem alta, loja online vendendo rápido e táticas de marketing, com bônus para quem compra no dia.",
-   "2222524012473362": "Vende o ebook como atalho que junta fornecedores e estratégias para começar a revender importados.",
-   "1156066093706662": "Basta o celular e gostar de perfume: transforma o interesse em negócio, desde que se saiba onde comprar e como divulgar.",
-   "1164597269663240": "Fala com mães que precisam de renda extra sem sair de casa e mostra a revenda de importados como saída.",
-   "2497692207715394": "Puxa pelo preço de R$97 como porta de entrada para montar a própria revenda sem garimpar informação."
+   "970137759110303": "A margem está em saber onde comprar; o ebook entrega fornecedores e a estrutura para revender importados.",
+   "1660422375632272": "Mostra a revenda de perfumes importados como oportunidade e oferece o ebook com fornecedores e escolha de produtos.",
+   "961233773732254": "Para quem quer revender importados e não sabe por onde começar: material para sair do zero.",
+   "1170128815914607": "Apresenta o ebook como atalho, com fornecedores e estratégias, para entrar na revenda de perfumaria.",
+   "1208226221686325": "Ângulo dos decants: frascos pequenos como porta de entrada para empreender com perfumes importados.",
+   "1525788857283494": "Promete revelar os bastidores de uma loja de perfumaria: fornecedores, compra, preço e divulgação.",
+   "1204159728605612": "Só com o celular já dá para começar a revender importados; o ebook mostra fornecedores e como divulgar."
   },
   "criativos": [
    {
     "id": "1035112109339090",
     "inicio": "2026-09-17",
-    "copias": 13,
+    "copias": 6,
     "formato": "vídeo",
     "grupo": "antigo",
     "gancho": "Fala com quem quer revender perfumes e cosméticos importados mas não sabe o primeiro passo; vende o ebook com fornecedores e escolha de produtos."
    },
    {
-    "id": "29965386979718104",
-    "inicio": "2026-10-29",
-    "copias": 5,
+    "id": "970137759110303",
+    "inicio": "2026-11-10",
+    "copias": 6,
     "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Alerta para o prejuízo de começar na perfumaria sem direção e apresenta o curso como atalho"
+    "gancho": "A margem está em saber onde comprar; o ebook entrega fornecedores e a estrutura para revender importados."
    },
    {
-    "id": "1599728365505201",
-    "inicio": "2026-10-30",
-    "copias": 5,
+    "id": "1660422375632272",
+    "inicio": "2026-11-10",
+    "copias": 1,
     "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Fala com quem quer empreender com perfume importado mas não sabe onde comprar nem como montar a loja; o ebook organiza esse começo."
+    "gancho": "Mostra a revenda de perfumes importados como oportunidade e oferece o ebook com fornecedores e escolha de produtos."
    },
    {
-    "id": "1747769642991979",
-    "inicio": "2026-10-30",
-    "copias": 5,
+    "id": "961233773732254",
+    "inicio": "2026-11-10",
+    "copias": 6,
     "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Lista de promessas: fornecedores com margem alta, loja online vendendo rápido e táticas de marketing, com bônus para quem compra no dia."
+    "gancho": "Para quem quer revender importados e não sabe por onde começar: material para sair do zero."
    },
    {
-    "id": "2222524012473362",
-    "inicio": "2026-12-21",
+    "id": "1170128815914607",
+    "inicio": "2026-12-23",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Vende o ebook como atalho que junta fornecedores e estratégias para começar a revender importados."
+    "gancho": "Apresenta o ebook como atalho, com fornecedores e estratégias, para entrar na revenda de perfumaria."
    },
    {
-    "id": "1156066093706662",
-    "inicio": "2026-12-21",
+    "id": "1208226221686325",
+    "inicio": "2026-12-23",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Basta o celular e gostar de perfume: transforma o interesse em negócio, desde que se saiba onde comprar e como divulgar."
+    "gancho": "Ângulo dos decants: frascos pequenos como porta de entrada para empreender com perfumes importados."
    },
    {
-    "id": "1164597269663240",
-    "inicio": "2026-12-21",
+    "id": "1525788857283494",
+    "inicio": "2026-12-23",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Fala com mães que precisam de renda extra sem sair de casa e mostra a revenda de importados como saída."
+    "gancho": "Promete revelar os bastidores de uma loja de perfumaria: fornecedores, compra, preço e divulgação."
    },
    {
-    "id": "2497692207715394",
-    "inicio": "2026-12-21",
+    "id": "1204159728605612",
+    "inicio": "2026-12-23",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Puxa pelo preço de R$97 como porta de entrada para montar a própria revenda sem garimpar informação."
+    "gancho": "Só com o celular já dá para começar a revender importados; o ebook mostra fornecedores e como divulgar."
    }
   ],
-  "criativos_em": "2026-12-21",
+  "criativos_em": "2026-12-28",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -931,12 +904,12 @@
    "bonus": null,
    "garantia_dias": null,
    "checkout": null,
-   "video": false,
+   "video": null,
    "order_bump": null,
    "formato": "quiz de entrada",
    "promessa": "Teste rápido que leva a um método para revender perfumes e cosméticos importados pela internet, sem loja física",
    "h1_hash": null,
-   "lida_em": "2026-12-21"
+   "lida_em": "2026-12-28"
   }
  },
  "telmacristina.com": {
@@ -1039,11 +1012,11 @@
    "2003722107189445": "Promete à cabeleireira loiros perfeitos e fama de referência no salão, com diagnóstico do fio e colorimetria passo a passo.",
    "1955453488447080": "Promete à cabeleireira loiros perfeitos e fama de referência no salão, com diagnóstico do fio e colorimetria passo a passo.",
    "1283834403953073": "Promete à cabeleireira loiros perfeitos e fama de referência no salão, com diagnóstico do fio e colorimetria passo a passo.",
-   "1099880066217579": "Combo com todos os ebooks da autora e gravação de um evento, com preço cheio riscado e valor final bem menor (vende o pacote, não só o ebook de loiros).",
-   "1085531694447771": "Combo com todos os ebooks da autora e gravação de um evento, com preço cheio riscado e valor final bem menor (vende o pacote, não só o ebook de loiros).",
-   "2206943776838931": "Combo com todos os ebooks da autora e gravação de um evento, com preço cheio riscado e valor final bem menor (vende o pacote, não só o ebook de loiros).",
-   "4205772726381897": "Combo com todos os ebooks da autora e gravação de um evento, com preço cheio riscado e valor final bem menor (vende o pacote, não só o ebook de loiros).",
-   "2065737904143619": "Combo com todos os ebooks da autora e gravação de um evento, com preço cheio riscado e valor final bem menor (vende o pacote, não só o ebook de loiros)."
+   "1827100535049254": "Outro produto da mesma autora: ebook de colorimetria avançada (método em vez de sorte), com uma cola de consulta rápida de brinde.",
+   "1725539745903575": "Outro produto da mesma autora: ebook de colorimetria avançada (método em vez de sorte), com uma cola de consulta rápida de brinde.",
+   "1648196017106513": "Outro produto da mesma autora: ebook de colorimetria avançada (método em vez de sorte), com uma cola de consulta rápida de brinde.",
+   "1115639534865461": "Outro produto da mesma autora: ebook de colorimetria avançada (método em vez de sorte), com uma cola de consulta rápida de brinde.",
+   "1991220615621630": "Outro produto da mesma autora: ebook de colorimetria avançada (método em vez de sorte), com uma cola de consulta rápida de brinde."
   },
   "criativos": [
    {
@@ -1071,47 +1044,47 @@
     "gancho": "Promete à cabeleireira loiros perfeitos e fama de referência no salão, com diagnóstico do fio e colorimetria passo a passo."
    },
    {
-    "id": "1099880066217579",
-    "inicio": "2026-11-16",
-    "copias": 4,
+    "id": "1827100535049254",
+    "inicio": "2026-12-17",
+    "copias": 1,
     "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Combo com todos os ebooks da autora e gravação de um evento, com preço cheio riscado e valor final bem menor (vende o pacote, não só o ebook de loiros)."
+    "gancho": "Outro produto da mesma autora: ebook de colorimetria avançada (método em vez de sorte), com uma cola de consulta rápida de brinde."
    },
    {
-    "id": "1085531694447771",
-    "inicio": "2026-11-23",
+    "id": "1725539745903575",
+    "inicio": "2026-12-26",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Combo com todos os ebooks da autora e gravação de um evento, com preço cheio riscado e valor final bem menor (vende o pacote, não só o ebook de loiros)."
+    "gancho": "Outro produto da mesma autora: ebook de colorimetria avançada (método em vez de sorte), com uma cola de consulta rápida de brinde."
    },
    {
-    "id": "2206943776838931",
-    "inicio": "2026-11-23",
+    "id": "1648196017106513",
+    "inicio": "2026-12-26",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Combo com todos os ebooks da autora e gravação de um evento, com preço cheio riscado e valor final bem menor (vende o pacote, não só o ebook de loiros)."
+    "gancho": "Outro produto da mesma autora: ebook de colorimetria avançada (método em vez de sorte), com uma cola de consulta rápida de brinde."
    },
    {
-    "id": "4205772726381897",
-    "inicio": "2026-11-23",
+    "id": "1115639534865461",
+    "inicio": "2026-12-24",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Combo com todos os ebooks da autora e gravação de um evento, com preço cheio riscado e valor final bem menor (vende o pacote, não só o ebook de loiros)."
+    "gancho": "Outro produto da mesma autora: ebook de colorimetria avançada (método em vez de sorte), com uma cola de consulta rápida de brinde."
    },
    {
-    "id": "2065737904143619",
-    "inicio": "2026-11-23",
-    "copias": 1,
+    "id": "1991220615621630",
+    "inicio": "2026-12-19",
+    "copias": 2,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Combo com todos os ebooks da autora e gravação de um evento, com preço cheio riscado e valor final bem menor (vende o pacote, não só o ebook de loiros)."
+    "gancho": "Outro produto da mesma autora: ebook de colorimetria avançada (método em vez de sorte), com uma cola de consulta rápida de brinde."
    }
   ],
-  "criativos_em": "2026-11-23",
+  "criativos_em": "2026-12-28",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -1124,9 +1097,9 @@
    "video": false,
    "order_bump": null,
    "formato": "PDF (ebook)",
-   "promessa": "Cabeleireira aprende a corrigir e clarear cabelos difíceis até um loiro impecável, com as técnicas que a autora usa no salão.",
+   "promessa": "Cabeleireira aprende a diagnosticar e executar um loiro impecável mesmo em cabelos difíceis",
    "h1_hash": "281e0174bd56",
-   "lida_em": "2026-11-23"
+   "lida_em": "2026-12-28"
   }
  },
  "hofacil.com.br": {
@@ -1229,11 +1202,11 @@
    "1713785180374293": "Confissão de quem passava o fim de semana arrumando e via tudo voltar; culpa a falta de método, não de esforço",
    "29170682495916818": "Casa recém-limpa que parece suja por causa de objetos fora do lugar; promete ensinar a manter",
    "1163850292775498": "Arruma de manhã e encontra bagunça à noite; o problema é não ter um sistema que se sustenta",
-   "1688161842813187": "Arruma de manhã e encontra bagunça à noite; o problema é não ter um sistema que se sustenta",
-   "2265188824093218": "Cena da casa arrumada no domingo e bagunçada na terça; método mira pontos-chave sem tomar o fim de semana",
-   "4662954847308644": "Cena da casa arrumada no domingo e bagunçada na terça; método mira pontos-chave sem tomar o fim de semana",
-   "1410634380955043": "Vídeo de inspiração sobre a sensação de leveza de um lar organizado",
-   "1673653480904484": "Carrossel de hábitos de uma rotina elegante dentro de casa, com curiosidade sobre um dos itens"
+   "2356625695175125": "Falas de alunas mostram que a arrumação não dura; a autora diz que falta método de manutenção e apresenta o curso.",
+   "1167827412810840": "Casa recém-limpa que parece suja por causa de coisas fora do lugar; o curso ensina a manter a ordem cômodo a cômodo.",
+   "1627446072390228": "Casa recém-limpa que parece suja por causa de coisas fora do lugar; o curso ensina a manter a ordem cômodo a cômodo.",
+   "1190552923670169": "Relato pessoal de anos arrumando tudo no fim de semana sem durar; hábitos reunidos num método.",
+   "1176650734989425": "Casa recém-limpa que parece suja por causa de coisas fora do lugar; o curso ensina a manter a ordem cômodo a cômodo."
   },
   "criativos": [
    {
@@ -1247,7 +1220,7 @@
    {
     "id": "29170682495916818",
     "inicio": "2026-12-05",
-    "copias": 1,
+    "copias": 2,
     "formato": "imagem",
     "grupo": "antigo",
     "gancho": "Casa recém-limpa que parece suja por causa de objetos fora do lugar; promete ensinar a manter"
@@ -1255,53 +1228,53 @@
    {
     "id": "1163850292775498",
     "inicio": "2026-12-05",
-    "copias": 1,
+    "copias": 2,
     "formato": "vídeo",
     "grupo": "antigo",
     "gancho": "Arruma de manhã e encontra bagunça à noite; o problema é não ter um sistema que se sustenta"
    },
    {
-    "id": "1688161842813187",
-    "inicio": "2026-12-10",
-    "copias": 1,
-    "formato": "imagem",
+    "id": "2356625695175125",
+    "inicio": "2026-12-05",
+    "copias": 3,
+    "formato": "vídeo",
     "grupo": "antigo",
-    "gancho": "Arruma de manhã e encontra bagunça à noite; o problema é não ter um sistema que se sustenta"
+    "gancho": "Falas de alunas mostram que a arrumação não dura; a autora diz que falta método de manutenção e apresenta o curso."
    },
    {
-    "id": "2265188824093218",
-    "inicio": "2026-12-11",
-    "copias": 1,
-    "formato": "imagem",
-    "grupo": "novo",
-    "gancho": "Cena da casa arrumada no domingo e bagunçada na terça; método mira pontos-chave sem tomar o fim de semana"
-   },
-   {
-    "id": "4662954847308644",
-    "inicio": "2026-12-11",
-    "copias": 1,
-    "formato": "imagem",
-    "grupo": "novo",
-    "gancho": "Cena da casa arrumada no domingo e bagunçada na terça; método mira pontos-chave sem tomar o fim de semana"
-   },
-   {
-    "id": "1410634380955043",
-    "inicio": "2026-12-11",
+    "id": "1167827412810840",
+    "inicio": "2026-12-25",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Vídeo de inspiração sobre a sensação de leveza de um lar organizado"
+    "gancho": "Casa recém-limpa que parece suja por causa de coisas fora do lugar; o curso ensina a manter a ordem cômodo a cômodo."
    },
    {
-    "id": "1673653480904484",
-    "inicio": "2026-12-11",
+    "id": "1627446072390228",
+    "inicio": "2026-12-25",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Casa recém-limpa que parece suja por causa de coisas fora do lugar; o curso ensina a manter a ordem cômodo a cômodo."
+   },
+   {
+    "id": "1190552923670169",
+    "inicio": "2026-12-25",
     "copias": 1,
     "formato": "imagem",
     "grupo": "novo",
-    "gancho": "Carrossel de hábitos de uma rotina elegante dentro de casa, com curiosidade sobre um dos itens"
+    "gancho": "Relato pessoal de anos arrumando tudo no fim de semana sem durar; hábitos reunidos num método."
+   },
+   {
+    "id": "1176650734989425",
+    "inicio": "2026-12-21",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Casa recém-limpa que parece suja por causa de coisas fora do lugar; o curso ensina a manter a ordem cômodo a cômodo."
    }
   ],
-  "criativos_em": "2026-12-14",
+  "criativos_em": "2026-12-28",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -1313,105 +1286,112 @@
    "checkout": "Hubla",
    "video": false,
    "order_bump": null,
-   "formato": "curso em vídeo + ebook + planner",
-   "promessa": "Sistema para a casa se manter organizada com cerca de uma hora por dia, sem maratona no fim de semana",
+   "formato": "curso em vídeo + ebook e materiais",
+   "promessa": "Método curto de manutenção diária para a casa ficar arrumada sem faxina toda semana",
    "h1_hash": "4123eb94d913",
-   "lida_em": "2026-12-14"
+   "lida_em": "2026-12-28"
   }
  },
  "saizenschool.com.br": {
   "ganchos": {
-   "1186006343870330": "Pacote Black (não o protocolo de R$47): vários produtos de periodização para personal trainers, com acesso vitalício, provocando quem monta treino no improviso.",
-   "2781803518901351": "Pacote Black (não o protocolo de R$47): vários produtos de periodização para personal trainers, com acesso vitalício, provocando quem monta treino no improviso.",
-   "4599726343645255": "Pacote Black (não o protocolo de R$47): vários produtos de periodização para personal trainers, com acesso vitalício, provocando quem monta treino no improviso.",
-   "1143901788339761": "Pacote Black (não o protocolo de R$47): vários produtos de periodização para personal trainers, com acesso vitalício, provocando quem monta treino no improviso.",
-   "1181010034619656": "Pacote Black (não o protocolo de R$47): vários produtos de periodização para personal trainers, com acesso vitalício, provocando quem monta treino no improviso.",
-   "1464641875248107": "Convite para aula gratuita sobre tirar mais repetições efetivas com a mesma carga.",
-   "1597569032057732": "Anuncia o método reformulado, trocando técnicas antigas por novas de intensidade, e chama para aula gratuita.",
-   "1809159563710982": "Mostra uma amostra do protocolo (aquecimento, uma série perto da falha, regra para subir carga) e chama para a aula gratuita."
+   "1944467840256490": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia.",
+   "1188536083932515": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia.",
+   "1895747094934984": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia.",
+   "1711893480447795": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia.",
+   "4216051128698416": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia.",
+   "2079759162710235": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia.",
+   "1873565073788106": "Outro produto do mesmo anunciante: assinatura trimestral com preço de lançamento.",
+   "1728206755609589": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia."
   },
   "criativos": [
    {
-    "id": "1186006343870330",
-    "inicio": "2026-11-22",
-    "copias": 2,
-    "formato": "imagem",
-    "grupo": "antigo",
-    "gancho": "Pacote Black (não o protocolo de R$47): vários produtos de periodização para personal trainers, com acesso vitalício, provocando quem monta treino no improviso."
-   },
-   {
-    "id": "2781803518901351",
-    "inicio": "2026-11-22",
-    "copias": 1,
-    "formato": "imagem",
-    "grupo": "antigo",
-    "gancho": "Pacote Black (não o protocolo de R$47): vários produtos de periodização para personal trainers, com acesso vitalício, provocando quem monta treino no improviso."
-   },
-   {
-    "id": "4599726343645255",
-    "inicio": "2026-11-22",
-    "copias": 2,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Pacote Black (não o protocolo de R$47): vários produtos de periodização para personal trainers, com acesso vitalício, provocando quem monta treino no improviso."
-   },
-   {
-    "id": "1143901788339761",
-    "inicio": "2026-11-22",
-    "copias": 1,
-    "formato": "imagem",
-    "grupo": "antigo",
-    "gancho": "Pacote Black (não o protocolo de R$47): vários produtos de periodização para personal trainers, com acesso vitalício, provocando quem monta treino no improviso."
-   },
-   {
-    "id": "1181010034619656",
-    "inicio": "2026-12-05",
+    "id": "1944467840256490",
+    "inicio": "2026-12-15",
     "copias": 1,
     "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Pacote Black (não o protocolo de R$47): vários produtos de periodização para personal trainers, com acesso vitalício, provocando quem monta treino no improviso."
+    "grupo": "antigo",
+    "gancho": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia."
    },
    {
-    "id": "1464641875248107",
-    "inicio": "2026-12-05",
+    "id": "1188536083932515",
+    "inicio": "2026-12-15",
     "copias": 1,
-    "formato": "imagem",
-    "grupo": "novo",
-    "gancho": "Convite para aula gratuita sobre tirar mais repetições efetivas com a mesma carga."
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia."
    },
    {
-    "id": "1597569032057732",
-    "inicio": "2026-12-04",
+    "id": "1895747094934984",
+    "inicio": "2026-12-15",
     "copias": 1,
-    "formato": "imagem",
-    "grupo": "novo",
-    "gancho": "Anuncia o método reformulado, trocando técnicas antigas por novas de intensidade, e chama para aula gratuita."
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia."
    },
    {
-    "id": "1809159563710982",
-    "inicio": "2026-12-04",
+    "id": "1711893480447795",
+    "inicio": "2026-12-15",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia."
+   },
+   {
+    "id": "4216051128698416",
+    "inicio": "2026-12-27",
     "copias": 1,
     "formato": "vídeo",
     "grupo": "novo",
-    "gancho": "Mostra uma amostra do protocolo (aquecimento, uma série perto da falha, regra para subir carga) e chama para a aula gratuita."
+    "gancho": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia."
+   },
+   {
+    "id": "2079759162710235",
+    "inicio": "2026-12-27",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia."
+   },
+   {
+    "id": "1873565073788106",
+    "inicio": "2026-12-27",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "novo",
+    "gancho": "Outro produto do mesmo anunciante: assinatura trimestral com preço de lançamento."
+   },
+   {
+    "id": "1728206755609589",
+    "inicio": "2026-12-27",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Lançamento da versão 2 do curso de treino do autor: pagamento único com desconto grande sobre o preço cheio e garantia."
    }
   ],
-  "criativos_em": "2026-12-07",
-  "mudancas": [],
+  "criativos_em": "2026-12-28",
+  "mudancas": [
+   {
+    "d": "2026-12-28",
+    "tipo": "preço",
+    "de": "R$47",
+    "para": "R$297"
+   }
+  ],
   "pagina": {
    "precos": [
-    "R$47"
+    "R$297"
    ],
-   "ancora": null,
-   "bonus": 1,
-   "garantia_dias": 7,
+   "ancora": "R$2.997",
+   "bonus": null,
+   "garantia_dias": null,
    "checkout": "Hubla",
-   "video": null,
+   "video": false,
    "order_bump": null,
-   "formato": "livro digital + programa de treino + aula bônus",
-   "promessa": "Protocolo de treino em níveis de intensidade para quem treina e não vê o resultado que busca.",
+   "formato": "pacote de cursos e ebooks de treino",
+   "promessa": "Promoção de fim de ano com acesso a todo o ecossistema de treino do autor por pagamento único",
    "h1_hash": "e50c3c207ef2",
-   "lida_em": "2026-12-07"
+   "lida_em": "2026-12-28"
   }
  },
  "oinvestidoremconsorcios.com.br": {
@@ -1539,7 +1519,7 @@
     "gancho": "IA genérica não serve ao engenheiro; skills prontas com norma brasileira transformam a IA em assistente técnico"
    }
   ],
-  "criativos_em": "2026-12-21",
+  "criativos_em": "2026-12-28",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -1551,10 +1531,10 @@
    "checkout": "Kavoo",
    "video": false,
    "order_bump": null,
-   "formato": "app com agentes de IA + planilhas",
-   "promessa": "Ferramenta de IA para o eletricista montar memoriais, laudos e propostas sem partir do zero",
+   "formato": "pacote de comandos e agentes de IA com app",
+   "promessa": "Pacote pronto para usar IA em memoriais, laudos e propostas de engenharia elétrica",
    "h1_hash": "49b19d3eb7f1",
-   "lida_em": "2026-12-21"
+   "lida_em": "2026-12-28"
   }
  },
  "incantatoeducacao.com.br": {
@@ -1869,7 +1849,7 @@
  "formuladaschaves.kpages.online": {
   "ganchos": {},
   "criativos": [],
-  "criativos_em": "2026-12-21",
+  "criativos_em": "2026-12-28",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -1882,9 +1862,9 @@
    "video": false,
    "order_bump": null,
    "formato": "guia digital",
-   "promessa": "Guia para o chaveiro sair das chaves residenciais e passar a codificar chaves de carro",
+   "promessa": "Material de consulta para chaveiros com codificação de veículos, alarmes, controles e fornecedores",
    "h1_hash": "d2b1bcf3309d",
-   "lida_em": "2026-12-21"
+   "lida_em": "2026-12-28"
   }
  },
  "pb.larigps.com.br": {
@@ -1983,7 +1963,7 @@
     "gancho": "Gancho de virada de ano: usa as metas de fim de ano (renda extra, hobby, negócio próprio) para vender a saboaria como recomeço."
    }
   ],
-  "criativos_em": "2026-12-21",
+  "criativos_em": "2026-12-28",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -1993,32 +1973,25 @@
    "bonus": 5,
    "garantia_dias": 7,
    "checkout": "Hotmart",
-   "video": false,
+   "video": null,
    "order_bump": null,
-   "formato": "apostila digital + comunidade com suporte",
-   "promessa": "Iniciante aprende a fazer sabonetes terapêuticos para vender como renda extra, com receitas prontas e suporte de professores",
+   "formato": "apostila digital (ebook)",
+   "promessa": "Apostila com dezenas de receitas de sabonete terapêutico para iniciante fazer em casa e vender como renda extra",
    "h1_hash": "7051ecd6c8a0",
-   "lida_em": "2026-12-21"
+   "lida_em": "2026-12-28"
   }
  },
  "passospelomundo.com.br": {
   "ganchos": {
-   "1949244952727411": "Conta de preço: cada guia de cidade espanhola custa R$57 e, com pouco a mais, leva o guia do país inteiro.",
    "1510754434575499": "Para quem planeja a Espanha: três guias digitais com roteiro, hospedagem, comida e transporte.",
    "1867994001020004": "Autoridade pessoal (morou no país e estudou turismo) mais a conta de economia do guia completo contra os avulsos.",
    "1715124076807763": "Dica de viagem em vídeo que termina chamando para baixar o roteiro de Madri ou da Espanha.",
    "2275896336609432": "Post de roteiro para salvar, com convite ao guia dia a dia de Madri e ao pacote da Espanha.",
-   "1170616742422049": "Itália: o roteiro que o autor queria ter na primeira viagem, com chamada para comentar e receber o link."
+   "1170616742422049": "Itália: o roteiro que o autor queria ter na primeira viagem, com chamada para comentar e receber o link.",
+   "996782603285993": "Curiosidades de Paris como gancho para o guia com sete dias de roteiro, rotas no mapa e restaurantes.",
+   "1249511010765605": "Escolhas que mudam a viagem à Costa Amalfitana; oferece o guia regional ou o da Itália inteira, cada um com seu preço."
   },
   "criativos": [
-   {
-    "id": "1949244952727411",
-    "inicio": "2026-12-14",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "antigo",
-    "gancho": "Conta de preço: cada guia de cidade espanhola custa R$57 e, com pouco a mais, leva o guia do país inteiro."
-   },
    {
     "id": "1510754434575499",
     "inicio": "2026-12-14",
@@ -2044,23 +2017,39 @@
     "gancho": "Dica de viagem em vídeo que termina chamando para baixar o roteiro de Madri ou da Espanha."
    },
    {
+    "id": "1170616742422049",
+    "inicio": "2026-12-20",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Itália: o roteiro que o autor queria ter na primeira viagem, com chamada para comentar e receber o link."
+   },
+   {
+    "id": "996782603285993",
+    "inicio": "2026-12-26",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Curiosidades de Paris como gancho para o guia com sete dias de roteiro, rotas no mapa e restaurantes."
+   },
+   {
+    "id": "1249511010765605",
+    "inicio": "2026-12-25",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Escolhas que mudam a viagem à Costa Amalfitana; oferece o guia regional ou o da Itália inteira, cada um com seu preço."
+   },
+   {
     "id": "2275896336609432",
     "inicio": "2026-12-20",
     "copias": 1,
     "formato": "imagem",
     "grupo": "novo",
     "gancho": "Post de roteiro para salvar, com convite ao guia dia a dia de Madri e ao pacote da Espanha."
-   },
-   {
-    "id": "1170616742422049",
-    "inicio": "2026-12-20",
-    "copias": 1,
-    "formato": "vídeo",
-    "grupo": "novo",
-    "gancho": "Itália: o roteiro que o autor queria ter na primeira viagem, com chamada para comentar e receber o link."
    }
   ],
-  "criativos_em": "2026-12-21",
+  "criativos_em": "2026-12-28",
   "mudancas": [],
   "pagina": {
    "precos": [
@@ -2077,7 +2066,276 @@
    "formato": "guias digitais de viagem",
    "promessa": "Roteiros de viagem dia a dia por destino, com mapas, onde comer e onde ficar",
    "h1_hash": null,
-   "lida_em": "2026-12-21"
+   "lida_em": "2026-12-28"
+  }
+ },
+ "mariahborgesfengshui.com.br": {
+  "ganchos": {
+   "1899393761214578": "Centenas de ajustes de Feng Shui em mapas mentais por cômodo, aplicáveis em minutos com o que já existe em casa.",
+   "1810717570196479": "Outro produto do mesmo anunciante: Casa Leve, centenas de ajustes de organização em mapas visuais para a casa não voltar a bagunçar.",
+   "1137523092493377": "Centenas de ajustes de Feng Shui em mapas mentais por cômodo, aplicáveis em minutos com o que já existe em casa.",
+   "1156680577141863": "Outro produto do mesmo anunciante: Casa Leve, centenas de ajustes de organização em mapas visuais para a casa não voltar a bagunçar.",
+   "2365172663882349": "Outro produto do mesmo anunciante: Casa Leve, centenas de ajustes de organização em mapas visuais para a casa não voltar a bagunçar.",
+   "4584690465103541": "Outro produto do mesmo anunciante: Casa Leve, centenas de ajustes de organização em mapas visuais para a casa não voltar a bagunçar.",
+   "1151775717663698": "Outro produto do mesmo anunciante: Casa Leve, centenas de ajustes de organização em mapas visuais para a casa não voltar a bagunçar.",
+   "1844367830186766": "Outro produto do mesmo anunciante: Casa Leve, centenas de ajustes de organização em mapas visuais para a casa não voltar a bagunçar."
+  },
+  "criativos": [
+   {
+    "id": "1899393761214578",
+    "inicio": "2026-12-08",
+    "copias": 2,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Centenas de ajustes de Feng Shui em mapas mentais por cômodo, aplicáveis em minutos com o que já existe em casa."
+   },
+   {
+    "id": "1810717570196479",
+    "inicio": "2026-12-12",
+    "copias": 3,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Outro produto do mesmo anunciante: Casa Leve, centenas de ajustes de organização em mapas visuais para a casa não voltar a bagunçar."
+   },
+   {
+    "id": "1137523092493377",
+    "inicio": "2026-12-13",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Centenas de ajustes de Feng Shui em mapas mentais por cômodo, aplicáveis em minutos com o que já existe em casa."
+   },
+   {
+    "id": "1156680577141863",
+    "inicio": "2026-12-15",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Outro produto do mesmo anunciante: Casa Leve, centenas de ajustes de organização em mapas visuais para a casa não voltar a bagunçar."
+   },
+   {
+    "id": "2365172663882349",
+    "inicio": "2026-12-28",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Outro produto do mesmo anunciante: Casa Leve, centenas de ajustes de organização em mapas visuais para a casa não voltar a bagunçar."
+   },
+   {
+    "id": "4584690465103541",
+    "inicio": "2026-12-28",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Outro produto do mesmo anunciante: Casa Leve, centenas de ajustes de organização em mapas visuais para a casa não voltar a bagunçar."
+   },
+   {
+    "id": "1151775717663698",
+    "inicio": "2026-12-28",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Outro produto do mesmo anunciante: Casa Leve, centenas de ajustes de organização em mapas visuais para a casa não voltar a bagunçar."
+   },
+   {
+    "id": "1844367830186766",
+    "inicio": "2026-12-28",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Outro produto do mesmo anunciante: Casa Leve, centenas de ajustes de organização em mapas visuais para a casa não voltar a bagunçar."
+   }
+  ],
+  "criativos_em": "2026-12-28",
+  "mudancas": [],
+  "pagina": {
+   "precos": [
+    "R$47"
+   ],
+   "ancora": "R$197",
+   "bonus": 4,
+   "garantia_dias": 15,
+   "checkout": "Eduzz",
+   "video": false,
+   "order_bump": null,
+   "formato": "mapas mentais digitais",
+   "promessa": "Centenas de ajustes de Feng Shui por cômodo para harmonizar a casa em uma semana",
+   "h1_hash": "b06c02f5be3c",
+   "lida_em": "2026-12-28"
+  }
+ },
+ "eduliv.com.br": {
+  "ganchos": {
+   "3252906101767893": "Combo das quatro ferramentas de dados (Python, SQL, Power BI, Excel), centenas de aulas por preço de lanche.",
+   "29515736588088261": "Pare de pagar um curso por ferramenta: o portal libera as quatro de uma vez, com certificado.",
+   "1518164163749983": "Acesso ilimitado às quatro habilidades de dados para impulsionar a carreira, com materiais extras.",
+   "1669239447376120": "Dica rápida de usar o ChatGPT para montar planilha, como isca de conteúdo.",
+   "1636856214553969": "Professor veterano indica aprender dados, do Excel ao Python, para crescer ou mudar de carreira.",
+   "1141644532034228": "Outro produto do mesmo anunciante: pacote Office + Power BI para quem vai enfrentar teste de Excel em entrevista.",
+   "1687187459544045": "Tom de aluno: aulas em sequência como maratonar série, o curso que não se abandona no meio.",
+   "1023349464176726": "Outro produto do mesmo anunciante: matrícula aberta do pacote Office + Power BI com certificado."
+  },
+  "criativos": [
+   {
+    "id": "3252906101767893",
+    "inicio": "2026-12-12",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "antigo",
+    "gancho": "Combo das quatro ferramentas de dados (Python, SQL, Power BI, Excel), centenas de aulas por preço de lanche."
+   },
+   {
+    "id": "29515736588088261",
+    "inicio": "2026-12-12",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "antigo",
+    "gancho": "Pare de pagar um curso por ferramenta: o portal libera as quatro de uma vez, com certificado."
+   },
+   {
+    "id": "1518164163749983",
+    "inicio": "2026-12-12",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Acesso ilimitado às quatro habilidades de dados para impulsionar a carreira, com materiais extras."
+   },
+   {
+    "id": "1669239447376120",
+    "inicio": "2026-12-14",
+    "copias": 2,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Dica rápida de usar o ChatGPT para montar planilha, como isca de conteúdo."
+   },
+   {
+    "id": "1636856214553969",
+    "inicio": "2026-12-24",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Professor veterano indica aprender dados, do Excel ao Python, para crescer ou mudar de carreira."
+   },
+   {
+    "id": "1141644532034228",
+    "inicio": "2026-12-24",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Outro produto do mesmo anunciante: pacote Office + Power BI para quem vai enfrentar teste de Excel em entrevista."
+   },
+   {
+    "id": "1687187459544045",
+    "inicio": "2026-12-24",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Tom de aluno: aulas em sequência como maratonar série, o curso que não se abandona no meio."
+   },
+   {
+    "id": "1023349464176726",
+    "inicio": "2026-12-24",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "novo",
+    "gancho": "Outro produto do mesmo anunciante: matrícula aberta do pacote Office + Power BI com certificado."
+   }
+  ],
+  "criativos_em": "2026-12-28"
+ },
+ "lp.forumtelecombr.com.br": {
+  "ganchos": {
+   "1826906301931692": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado.",
+   "4716334138645944": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado.",
+   "1885714889407828": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado.",
+   "1520855610145044": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado.",
+   "1187306920674007": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado.",
+   "1075293035629466": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado.",
+   "29665834636358668": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado.",
+   "1719977549535379": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado."
+  },
+  "criativos": [
+   {
+    "id": "1826906301931692",
+    "inicio": "2026-12-22",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado."
+   },
+   {
+    "id": "4716334138645944",
+    "inicio": "2026-12-22",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "antigo",
+    "gancho": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado."
+   },
+   {
+    "id": "1885714889407828",
+    "inicio": "2026-12-22",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "antigo",
+    "gancho": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado."
+   },
+   {
+    "id": "1520855610145044",
+    "inicio": "2026-12-22",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "antigo",
+    "gancho": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado."
+   },
+   {
+    "id": "1187306920674007",
+    "inicio": "2026-12-23",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "novo",
+    "gancho": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado."
+   },
+   {
+    "id": "1075293035629466",
+    "inicio": "2026-12-22",
+    "copias": 1,
+    "formato": "vídeo",
+    "grupo": "novo",
+    "gancho": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado."
+   },
+   {
+    "id": "29665834636358668",
+    "inicio": "2026-12-22",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "novo",
+    "gancho": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado."
+   },
+   {
+    "id": "1719977549535379",
+    "inicio": "2026-12-22",
+    "copias": 1,
+    "formato": "imagem",
+    "grupo": "novo",
+    "gancho": "Combo de Natal: cinco formações de redes e servidores pelo preço de uma, com acesso vitalício e certificado."
+   }
+  ],
+  "criativos_em": "2026-12-28",
+  "mudancas": [],
+  "pagina": {
+   "precos": [
+    "R$97"
+   ],
+   "ancora": "R$485",
+   "bonus": 3,
+   "garantia_dias": 7,
+   "checkout": "Hotmart",
+   "video": false,
+   "order_bump": null,
+   "formato": "cursos online",
+   "promessa": "Cinco cursos de infraestrutura de redes por tempo limitado com acesso vitalício e certificado",
+   "h1_hash": "de5e956487f8",
+   "lida_em": "2026-12-28"
   }
  }
 }
